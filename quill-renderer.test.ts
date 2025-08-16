@@ -2,7 +2,11 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 
 /** just for syntax highlighting */
-const html = (str: TemplateStringsArray) => str.join('');
+const html = (str: TemplateStringsArray, ...args: string[]) => {
+  return str.reduce((result, part, i) => {
+    return result + part + (args[i] ?? '');
+  }, '');
+}
 
 type DeepReadonly<T> = {
   readonly [K in keyof T]: T[K] extends object
@@ -15,6 +19,9 @@ export type QuillJson = {
     [key: string]: {
       ops: Array<{
         insert: string;
+        attributes?: {
+          bold?: "true" | "false";
+        }
       }>;
       zoneId: "0";
       zoneType: "Z";
@@ -37,6 +44,30 @@ const singleInsert = {
   }
 } as const;
 
+const bold = {
+  "version": 2,
+  "deltas": {
+    "0": {
+      "zoneId": "0",
+      "zoneType": "Z",
+      "ops": [
+        {
+          "insert": "Each business owner and business representative must have a valid United States Passport/Passport Card, United States Driver License, State ID, "
+        },
+        {
+          "attributes": {
+            "bold": "true"
+          },
+          "insert": "or"
+        },
+        {
+          "insert": " Permanent Resident Card."
+        },
+      ]
+    }
+  }
+} as const satisfies QuillJson;
+
 const encodeDoc = (quillJson: DeepReadonly<QuillJson>) => {
   return JSON.stringify({
     "code": 0,
@@ -51,17 +82,28 @@ const encodeDoc = (quillJson: DeepReadonly<QuillJson>) => {
 
   }, null, 2);
 }
-console.log(encodeDoc(singleInsert));
+console.log(encodeDoc(bold));
 
 const renderQuill = (quillJson: DeepReadonly<QuillJson>): string => {
-  return `<span>${quillJson.deltas['0']!.ops[0]!.insert.replace('\n', '')}</span>`;
+  const ops = quillJson.deltas["0"]!.ops;
+  return ops.map(op => {
+    if (op.attributes?.bold === "true") {
+      return html`<strong>${op.insert}</strong>`;
+    }
+    return html`<span>${op.insert}</span>`;
+  }).join('');
 }
 
 test('quill-renderer', (t) => {
-  t.test('should render simple document', () => {
+  t.test('single insert', () => {
     const want = html`<span>This is a simple document.</span>`
     const got = renderQuill(singleInsert)
     assert.strictEqual(got, want);
   });
+  t.test('bold text', () => {
+    const want = html`<span>Each business owner and business representative must have a valid United States Passport/Passport Card, United States Driver License, State ID, </span><strong>or</strong><span> Permanent Resident Card.</span>`;
+    const got = renderQuill(bold);
+    assert.strictEqual(got, want);
+  })
 
 })
