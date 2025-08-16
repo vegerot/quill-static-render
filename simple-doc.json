@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "deltas": {
+    "0": {
+      "ops": [
+        {
+          "insert": "This is a simple document.\n"
+        }
+      ]
+    }
+  }
+}

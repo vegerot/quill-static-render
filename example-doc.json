@@ -1,0 +1,2437 @@
+{
+  "version": 2,
+  "deltas": {
+    "0": {
+      "ops": [
+        {
+          "attributes": {
+            "lmkr": "1",
+            "heading": "h1",
+            "insertorder": "first",
+            "id": "EB8D00D0"
+          },
+          "insert": "*"
+        },
+        {
+          "insert": "Easy Guide to Kick-Start Your Business on TikTok Shop - Individual Sellers\n"
+        },
+        {
+          "attributes": {
+            "lmkr": "1",
+            "heading": "h2"
+          },
+          "insert": "*"
+        },
+        {
+          "insert": "What are the Requirements?\n"
+        },
+        {
+          "attributes": {
+            "lmkr": "1",
+            "list": "bullet1",
+            "start": "1",
+            "origin-start": "1"
+          },
+          "insert": "*"
+        },
+        {
+          "insert": "Applicants must be at least 18 years old.\n"
+        },
+        {
+          "attributes": {
+            "lmkr": "1",
+            "list": "bullet1",
+            "start": "1",
+            "origin-start": "1"
+          },
+          "insert": "*"
+        },
+        {
+          "insert": "Each business owner and business representative must have a valid United States Passport/Passport Card, United States Driver License, State ID, "
+        },
+        {
+          "attributes": {
+            "bold": "true"
+          },
+          "insert": "or"
+        },
+        {
+          "insert": " Permanent Resident Card.\n"
+        },
+        {
+          "attributes": {
+            "lmkr": "1",
+            "list": "bullet1",
+            "start": "1",
+            "origin-start": "1"
+          },
+          "insert": "*"
+        },
+        {
+          "insert": "Applicants must use a phone number and email address not already used to open another shop.\n"
+        },
+        {
+          "attributes": {
+            "lmkr": "1",
+            "list": "bullet1",
+            "start": "1",
+            "origin-start": "1"
+          },
+          "insert": "*"
+        },
+        {
+          "insert": "Politicians are "
+        },
+        {
+          "attributes": {
+            "hyperlink": "{\"href\":\"https://support.tiktok.com/en/using-tiktok/growing-your-audience/government-politician-and-political-party-accounts\",\"linkId\":\"DEjOUVmL6E\"}"
+          },
+          "insert": "prohibited"
+        },
+        {
+          "insert": " from becoming TikTok Shop sellers.\n"
+        },
+        {
+          "attributes": {
+            "lmkr": "1",
+            "list": "bullet1",
+            "start": "1",
+            "origin-start": "1"
+          },
+          "insert": "*"
+        },
+        {
+          "insert": "Applicants must reside in the USA.\n"
+        },
+        {
+          "attributes": {
+            "lmkr": "1",
+            "heading": "h2"
+          },
+          "insert": "*"
+        },
+        {
+          "insert": "What Information Will Need to be Provided?\n"
+        },
+        {
+          "attributes": {
+            "lmkr": "1",
+            "list": "bullet1",
+            "start": "1",
+            "origin-start": "1"
+          },
+          "insert": "*"
+        },
+        {
+          "insert": "Legal name\n"
+        },
+        {
+          "attributes": {
+            "lmkr": "1",
+            "list": "bullet1",
+            "start": "1",
+            "origin-start": "1"
+          },
+          "insert": "*"
+        },
+        {
+          "insert": "Date of Birth\n"
+        },
+        {
+          "attributes": {
+            "lmkr": "1",
+            "list": "bullet1",
+            "start": "1",
+            "origin-start": "1"
+          },
+          "insert": "*"
+        },
+        {
+          "insert": "Physical Residential address\n"
+        },
+        {
+          "attributes": {
+            "lmkr": "1",
+            "list": "bullet1",
+            "start": "1",
+            "origin-start": "1"
+          },
+          "insert": "*"
+        },
+        {
+          "insert": "Expiration date of your valid ID\n"
+        },
+        {
+          "attributes": {
+            "lmkr": "1",
+            "list": "bullet2",
+            "start": "1",
+            "origin-start": "1"
+          },
+          "insert": "*"
+        },
+        {
+          "insert": "If State ID does not have expiration date, please enter \"00-00-0000\" into the date. \n"
+        },
+        {
+          "attributes": {
+            "lmkr": "1",
+            "list": "bullet1",
+            "start": "1",
+            "origin-start": "1"
+          },
+          "insert": "*"
+        },
+        {
+          "insert": "Social Security Number (SSN, last 4 digits)\n"
+        },
+        {
+          "attributes": {
+            "lmkr": "1",
+            "list": "bullet2",
+            "start": "1",
+            "origin-start": "1"
+          },
+          "insert": "*"
+        },
+        {
+          "insert": "If not available, Individual Taxpayer Identification Number (ITIN) is also allowed.\n"
+        },
+        {
+          "attributes": {
+            "lmkr": "1",
+            "list": "bullet1",
+            "start": "1",
+            "origin-start": "1"
+          },
+          "insert": "*"
+        },
+        {
+          "insert": "Bank Account information\n"
+        },
+        {
+          "attributes": {
+            "lmkr": "1",
+            "heading": "h2"
+          },
+          "insert": "*"
+        },
+        {
+          "insert": "What Documents Will Be Requested? \n"
+        },
+        {
+          "attributes": {
+            "lmkr": "1",
+            "list": "bullet1",
+            "start": "1",
+            "origin-start": "1"
+          },
+          "insert": "*"
+        },
+        {
+          "insert": "For Identification:\n"
+        },
+        {
+          "attributes": {
+            "lmkr": "1",
+            "list": "bullet2",
+            "start": "1",
+            "origin-start": "1"
+          },
+          "insert": "*"
+        },
+        {
+          "insert": "If applying with a United States Passport/Passport Card:\n"
+        },
+        {
+          "attributes": {
+            "lmkr": "1",
+            "list": "bullet3",
+            "start": "1",
+            "origin-start": "1"
+          },
+          "insert": "*"
+        },
+        {
+          "insert": "Submit with the biographic data page (with your photograph, full legal name, date, place of birth and expiration date);\n"
+        },
+        {
+          "attributes": {
+            "lmkr": "1",
+            "list": "bullet2",
+            "start": "1",
+            "origin-start": "1"
+          },
+          "insert": "*"
+        },
+        {
+          "insert": "If applying with a United States Driver License or State ID:\n"
+        },
+        {
+          "attributes": {
+            "lmkr": "1",
+            "list": "bullet3",
+            "start": "1",
+            "origin-start": "1"
+          },
+          "insert": "*"
+        },
+        {
+          "insert": "Submit with the front side with your photograph, full legal name, date, place of birth, and expiration date.\n"
+        },
+        {
+          "attributes": {
+            "lmkr": "1",
+            "list": "bullet3",
+            "start": "1",
+            "origin-start": "1"
+          },
+          "insert": "*"
+        },
+        {
+          "insert": "If State ID does not have expiration date, please enter \"00-00-0000\" into the date. \n"
+        },
+        {
+          "attributes": {
+            "lmkr": "1",
+            "list": "bullet2",
+            "start": "1",
+            "origin-start": "1"
+          },
+          "insert": "*"
+        },
+        {
+          "insert": "If applying with a United States Permanent Resident Card:\n"
+        },
+        {
+          "attributes": {
+            "lmkr": "1",
+            "list": "bullet3",
+            "start": "1",
+            "origin-start": "1"
+          },
+          "insert": "*"
+        },
+        {
+          "insert": "Submit with the front side with your photograph, full legal name, date, place of birth, and expiration date.\n"
+        },
+        {
+          "attributes": {
+            "lmkr": "1",
+            "list": "bullet1",
+            "start": "1",
+            "origin-start": "1"
+          },
+          "insert": "*"
+        },
+        {
+          "insert": "For Address Validation: \n"
+        },
+        {
+          "attributes": {
+            "lmkr": "1",
+            "list": "bullet2",
+            "start": "1",
+            "origin-start": "1"
+          },
+          "insert": "*"
+        },
+        {
+          "insert": "Utility bill (gas/water/electricity/phone) or Insurance Policy or Bank statement or Credit Card bill\n"
+        },
+        {
+          "attributes": {
+            "lmkr": "1",
+            "list": "bullet1",
+            "start": "1",
+            "origin-start": "1"
+          },
+          "insert": "*"
+        },
+        {
+          "insert": "For tax purposes: W9 Form\n"
+        },
+        {
+          "attributes": {
+            "underline": "true",
+            "bold": "true"
+          },
+          "insert": "Note"
+        },
+        {
+          "attributes": {
+            "underline": "true"
+          },
+          "insert": ": All documents must be valid and not expired. Information from each uploaded document must match what was manually entered. Uploads must meet requirements of having the full document visible, and must not be altered. Please ensure all uploads of documents are <10 MB in PDF, JPEG (JPG) or PNG format."
+        },
+        {
+          "insert": "\n"
+        },
+        {
+          "attributes": {
+            "lmkr": "1",
+            "align": "center"
+          },
+          "insert": "*"
+        },
+        {
+          "insert": " ",
+          "attributes": {
+            "id": "rawSEeCy",
+            "image": "true",
+            "fileType": "image",
+            "fileSize": "0",
+            "canDownload": "true",
+            "fileUri": "tos-useast5-i-fsvlofm1vi-tx/c44e81046aad47bca96f547292e50ce7",
+            "fileSrc": "https://p16-oec-university-ttp-sign.tiktokcdn-us.com/tos-useast5-i-fsvlofm1vi-tx/c44e81046aad47bca96f547292e50ce7~tplv-fsvlofm1vi-image.png?lk3s=5d1a069b&x-expires=2069975710&x-signature=XGq5%2BY6L3MeyPRjxeqdVc2lSef4%3D"
+          }
+        },
+        {
+          "insert": "\n"
+        },
+        {
+          "attributes": {
+            "lmkr": "1",
+            "heading": "h1"
+          },
+          "insert": "*"
+        },
+        {
+          "insert": "Steps To register your account, visit the TikTok Shop "
+        },
+        {
+          "attributes": {
+            "hyperlink": "{\"href\":\"https://seller-us-accounts.tiktok.com/account/register.\",\"linkId\":\"eQzPBQnoRk\"}"
+          },
+          "insert": "Sign up page"
+        },
+        {
+          "insert": ".\n"
+        },
+        {
+          "attributes": {
+            "lmkr": "1",
+            "align": "center"
+          },
+          "insert": "*"
+        },
+        {
+          "insert": " ",
+          "attributes": {
+            "id": "JQJpHIqi",
+            "image": "true",
+            "fileType": "image",
+            "fileSize": "0",
+            "canDownload": "true",
+            "fileUri": "tos-useast5-i-fsvlofm1vi-tx/1560fd909c284f29a262db454873611e",
+            "fileSrc": "https://p16-oec-university-ttp-sign.tiktokcdn-us.com/tos-useast5-i-fsvlofm1vi-tx/1560fd909c284f29a262db454873611e~tplv-fsvlofm1vi-image.png?lk3s=5d1a069b&x-expires=2069975714&x-signature=ZPmxGQlwbDtvcK826nH6OJYe3j4%3D"
+          }
+        },
+        {
+          "insert": "\n"
+        },
+        {
+          "attributes": {
+            "lmkr": "1",
+            "align": "left"
+          },
+          "insert": "*"
+        },
+        {
+          "insert": "\n"
+        },
+        {
+          "attributes": {
+            "lmkr": "1",
+            "heading": "h3"
+          },
+          "insert": "*"
+        },
+        {
+          "attributes": {
+            "bold": "true"
+          },
+          "insert": "There are 2 ways for you to sign up:"
+        },
+        {
+          "insert": "\n"
+        },
+        {
+          "attributes": {
+            "lmkr": "1",
+            "heading": "h4"
+          },
+          "insert": "*"
+        },
+        {
+          "attributes": {
+            "underline": "true",
+            "italic": "true"
+          },
+          "insert": "Option 1 - Sign up with your TikTok account"
+        },
+        {
+          "insert": "\n"
+        },
+        {
+          "insert": "To sign up, the first option is by using your TikTok account. This can be done by selecting \"Use QR code\" and following the instructions, or by logging in using the phone/email/username associated with your TikTok account. \n"
+        },
+        {
+          "insert": "After logging into TikTok page, Select \"Authorize\".\n"
+        },
+        {
+          "attributes": {
+            "lmkr": "1",
+            "align": "center"
+          },
+          "insert": "*"
+        },
+        {
+          "insert": " ",
+          "attributes": {
+            "id": "meR4H4UI",
+            "image": "true",
+            "fileType": "image",
+            "fileSize": "0",
+            "canDownload": "true",
+            "fileUri": "tos-useast5-i-fsvlofm1vi-tx/e3226c422cc34a7ca368153b9239d7fc",
+            "fileSrc": "https://p16-oec-university-ttp-sign.tiktokcdn-us.com/tos-useast5-i-fsvlofm1vi-tx/e3226c422cc34a7ca368153b9239d7fc~tplv-fsvlofm1vi-image.png?lk3s=5d1a069b&x-expires=2069975714&x-signature=6WLaRjC4xwew7IHuI1nlQzzSGYQ%3D"
+          }
+        },
+        {
+          "insert": "\n"
+        },
+        {
+          "attributes": {
+            "lmkr": "1",
+            "heading": "h4"
+          },
+          "insert": "*"
+        },
+        {
+          "attributes": {
+            "underline": "true",
+            "italic": "true"
+          },
+          "insert": "Option 2 - Sign up with your email or phone number"
+        },
+        {
+          "insert": "\n"
+        },
+        {
+          "insert": "With this option, you can choose to enter your email address "
+        },
+        {
+          "attributes": {
+            "bold": "true"
+          },
+          "insert": "or"
+        },
+        {
+          "insert": " phone number to receive a verification code. This code can then be entered to start the registration process.\n"
+        },
+        {
+          "attributes": {
+            "lmkr": "1",
+            "align": "left"
+          },
+          "insert": "*"
+        },
+        {
+          "insert": "Email is set by default, but you have the option of signing up by entering your phone number: \n"
+        },
+        {
+          "attributes": {
+            "lmkr": "1",
+            "align": "center"
+          },
+          "insert": "*"
+        },
+        {
+          "insert": " ",
+          "attributes": {
+            "id": "epmrQoxs",
+            "image": "true",
+            "fileType": "image",
+            "fileSize": "0",
+            "canDownload": "true",
+            "fileUri": "tos-useast5-i-fsvlofm1vi-tx/037dfa8ab810438284a21787a7c26487",
+            "fileSrc": "https://p16-oec-university-ttp-sign.tiktokcdn-us.com/tos-useast5-i-fsvlofm1vi-tx/037dfa8ab810438284a21787a7c26487~tplv-fsvlofm1vi-image.png?lk3s=5d1a069b&x-expires=2069975715&x-signature=lsrx8Xa0aVBvD0m5GSKS1t52MsY%3D"
+          }
+        },
+        {
+          "insert": "\n"
+        },
+        {
+          "insert": "Type in the chosen email address or phone number. You will then receive a verification code email (when signing up with your email address) or text message (when signing up with your phone number).\n"
+        },
+        {
+          "attributes": {
+            "lmkr": "1",
+            "align": "center"
+          },
+          "insert": "*"
+        },
+        {
+          "insert": " ",
+          "attributes": {
+            "id": "bfcrMHP1",
+            "image": "true",
+            "fileType": "image",
+            "fileSize": "0",
+            "canDownload": "true",
+            "fileUri": "tos-useast5-i-fsvlofm1vi-tx/568b73a06ea2473b8e424a97eb586e0e",
+            "fileSrc": "https://p16-oec-university-ttp-sign.tiktokcdn-us.com/tos-useast5-i-fsvlofm1vi-tx/568b73a06ea2473b8e424a97eb586e0e~tplv-fsvlofm1vi-image.png?lk3s=5d1a069b&x-expires=2069975713&x-signature=fAYmje0Tm%2FXzqP1oyYgOsUdh04s%3D"
+          }
+        },
+        {
+          "insert": "\n"
+        },
+        {
+          "insert": "Enter the verification code. \n"
+        },
+        {
+          "attributes": {
+            "lmkr": "1",
+            "align": "center"
+          },
+          "insert": "*"
+        },
+        {
+          "insert": " ",
+          "attributes": {
+            "id": "Vs5HSNR7",
+            "image": "true",
+            "fileType": "image",
+            "fileSize": "0",
+            "canDownload": "true",
+            "fileUri": "tos-useast5-i-fsvlofm1vi-tx/d1c611498f3d4756a580b96f8384797a",
+            "fileSrc": "https://p16-oec-university-ttp-sign.tiktokcdn-us.com/tos-useast5-i-fsvlofm1vi-tx/d1c611498f3d4756a580b96f8384797a~tplv-fsvlofm1vi-image.png?lk3s=5d1a069b&x-expires=2069975714&x-signature=hCA%2B%2B2HFVBCs%2FYxQFYuCs%2F1TLEw%3D"
+          }
+        },
+        {
+          "insert": "\n"
+        },
+        {
+          "insert": "Set up a password to finish registering.\n"
+        },
+        {
+          "attributes": {
+            "horizontal-line": "true"
+          },
+          "insert": " "
+        },
+        {
+          "insert": "\n"
+        },
+        {
+          "attributes": {
+            "lmkr": "1",
+            "heading": "h2"
+          },
+          "insert": "*"
+        },
+        {
+          "attributes": {
+            "italic": "true"
+          },
+          "insert": "Issues with signing up"
+        },
+        {
+          "insert": "\n"
+        },
+        {
+          "insert": "If an error message appears stating \"Account already exists\", it means the phone number or email address you entered has already been registered for a TikTok Shop account or a TikTok for Business (Ads platform, etc.).\n"
+        },
+        {
+          "attributes": {
+            "lmkr": "1",
+            "align": "center"
+          },
+          "insert": "*"
+        },
+        {
+          "insert": " ",
+          "attributes": {
+            "id": "zGvepV0I",
+            "image": "true",
+            "fileType": "image",
+            "fileSize": "0",
+            "canDownload": "true",
+            "fileUri": "tos-useast5-i-fsvlofm1vi-tx/886a1a5a35424428a1a750490462e054",
+            "fileSrc": "https://p16-oec-university-ttp-sign.tiktokcdn-us.com/tos-useast5-i-fsvlofm1vi-tx/886a1a5a35424428a1a750490462e054~tplv-fsvlofm1vi-image.png?lk3s=5d1a069b&x-expires=2069975712&x-signature=WIfiysb4%2FC2GZqgH%2FlMxCYejB88%3D"
+          }
+        },
+        {
+          "insert": "\n"
+        },
+        {
+          "attributes": {
+            "lmkr": "1",
+            "list": "number1",
+            "start": "1",
+            "origin-start": "1",
+            "ol-id": "8FfAmiA2"
+          },
+          "insert": "*"
+        },
+        {
+          "insert": "If you made a mistake, select \"Change phone number\" or \"Change email address\".\n"
+        },
+        {
+          "attributes": {
+            "lmkr": "1",
+            "list": "number1",
+            "start": "2",
+            "origin-start": "2",
+            "ol-id": "8FfAmiA2"
+          },
+          "insert": "*"
+        },
+        {
+          "insert": "If you instead want to login to your existing account, select \"Log in\".\n"
+        },
+        {
+          "attributes": {
+            "lmkr": "1",
+            "list": "number2",
+            "start": "1",
+            "origin-start": "1",
+            "ol-id": "8FfAmiA2"
+          },
+          "insert": "*"
+        },
+        {
+          "insert": "On the next screen, fill in your login credentials (Choose \"Email\" or \"Phone\" depending on how you originally signed up.) \n"
+        },
+        {
+          "attributes": {
+            "lmkr": "1",
+            "align": "center",
+            "ol-id": "8FfAmiA2"
+          },
+          "insert": "*"
+        },
+        {
+          "insert": " ",
+          "attributes": {
+            "id": "RiJvsawK",
+            "image": "true",
+            "fileType": "image",
+            "fileSize": "0",
+            "canDownload": "true",
+            "fileUri": "tos-useast5-i-fsvlofm1vi-tx/c933013fd8a049deae738e07d102980f",
+            "fileSrc": "https://p16-oec-university-ttp-sign.tiktokcdn-us.com/tos-useast5-i-fsvlofm1vi-tx/c933013fd8a049deae738e07d102980f~tplv-fsvlofm1vi-image.png?lk3s=5d1a069b&x-expires=2069975713&x-signature=XClmavO9c0k%2Ffqi4oTHW%2BpMjNwA%3D"
+          }
+        },
+        {
+          "insert": "\n"
+        },
+        {
+          "attributes": {
+            "lmkr": "1",
+            "list": "number1",
+            "start": "3",
+            "origin-start": "3",
+            "ol-id": "8FfAmiA2"
+          },
+          "insert": "*"
+        },
+        {
+          "insert": "If you registered with your phone number, but forgot your password, you can:\n"
+        },
+        {
+          "attributes": {
+            "lmkr": "1",
+            "list": "number2",
+            "start": "1",
+            "origin-start": "1",
+            "ol-id": "8FfAmiA2"
+          },
+          "insert": "*"
+        },
+        {
+          "insert": "Log in with SMS code (text message, Option 1):\n"
+        },
+        {
+          "attributes": {
+            "lmkr": "1",
+            "list": "number3",
+            "start": "1",
+            "origin-start": "1",
+            "ol-id": "8FfAmiA2"
+          },
+          "insert": "*"
+        },
+        {
+          "insert": "Select \"Log in with SMS code\".\n"
+        },
+        {
+          "attributes": {
+            "lmkr": "1",
+            "list": "number3",
+            "start": "2",
+            "origin-start": "2",
+            "ol-id": "8FfAmiA2"
+          },
+          "insert": "*"
+        },
+        {
+          "insert": "Select \"Send code\" (it will send a text message with a code to the phone number that you filled in).\n"
+        },
+        {
+          "attributes": {
+            "lmkr": "1",
+            "list": "number3",
+            "start": "3",
+            "origin-start": "3",
+            "ol-id": "8FfAmiA2"
+          },
+          "insert": "*"
+        },
+        {
+          "insert": "Fill in the code received by text message.\n"
+        },
+        {
+          "attributes": {
+            "lmkr": "1",
+            "list": "number3",
+            "start": "4",
+            "origin-start": "4",
+            "ol-id": "8FfAmiA2"
+          },
+          "insert": "*"
+        },
+        {
+          "insert": "Select \"Log in\".\n"
+        },
+        {
+          "attributes": {
+            "lmkr": "1",
+            "list": "number2",
+            "start": "2",
+            "origin-start": "2",
+            "ol-id": "8FfAmiA2"
+          },
+          "insert": "*"
+        },
+        {
+          "insert": "Reset Password (Option 2)\n"
+        },
+        {
+          "attributes": {
+            "lmkr": "1",
+            "list": "number3",
+            "start": "1",
+            "origin-start": "1",
+            "ol-id": "8FfAmiA2"
+          },
+          "insert": "*"
+        },
+        {
+          "insert": "Select\"Forgot the password?\" (it will send a text message with a code to the phone number that you filled in).\n"
+        },
+        {
+          "attributes": {
+            "lmkr": "1",
+            "list": "number3",
+            "start": "2",
+            "origin-start": "2",
+            "ol-id": "8FfAmiA2"
+          },
+          "insert": "*"
+        },
+        {
+          "insert": "Enter the code received by text message.\n"
+        },
+        {
+          "attributes": {
+            "lmkr": "1",
+            "list": "number3",
+            "start": "3",
+            "origin-start": "3",
+            "ol-id": "8FfAmiA2"
+          },
+          "insert": "*"
+        },
+        {
+          "insert": "Fill in the new password in both password fields (must be identical).\n"
+        },
+        {
+          "attributes": {
+            "lmkr": "1",
+            "list": "number3",
+            "start": "4",
+            "origin-start": "4",
+            "ol-id": "8FfAmiA2"
+          },
+          "insert": "*"
+        },
+        {
+          "insert": "Select \"Reset Password\" (it should reset the password).\n"
+        },
+        {
+          "attributes": {
+            "aceTable": "rs4rqfh3zfimd18e2tlkjvi9pv04n2e9wa csvfvlfzk5f8ymmj451ayv36yz6dpgl5ou"
+          },
+          "insert": "*"
+        },
+        {
+          "insert": "\n"
+        },
+        {
+          "attributes": {
+            "lmkr": "1",
+            "list": "number1",
+            "start": "4",
+            "origin-start": "4",
+            "ol-id": "vSxvSaHY"
+          },
+          "insert": "*"
+        },
+        {
+          "insert": "If you registered with your email address, but forgot your password, you can:\n"
+        },
+        {
+          "attributes": {
+            "lmkr": "1",
+            "list": "number2",
+            "start": "1",
+            "origin-start": "1",
+            "ol-id": "vSxvSaHY"
+          },
+          "insert": "*"
+        },
+        {
+          "insert": "Reset Password (Option 3)\n"
+        },
+        {
+          "attributes": {
+            "lmkr": "1",
+            "list": "number2",
+            "start": "2",
+            "origin-start": "2",
+            "ol-id": "vSxvSaHY"
+          },
+          "insert": "*"
+        },
+        {
+          "insert": "Select \"Forgot the password?\" (it will send an email message with a code to the email address that you filled in).\n"
+        },
+        {
+          "attributes": {
+            "lmkr": "1",
+            "list": "number2",
+            "start": "3",
+            "origin-start": "3",
+            "ol-id": "vSxvSaHY"
+          },
+          "insert": "*"
+        },
+        {
+          "insert": "Enter the code received by email.\n"
+        },
+        {
+          "attributes": {
+            "lmkr": "1",
+            "list": "number2",
+            "start": "4",
+            "origin-start": "4",
+            "ol-id": "vSxvSaHY"
+          },
+          "insert": "*"
+        },
+        {
+          "insert": "Fill in the new password in both password fields (must be identical).\n"
+        },
+        {
+          "attributes": {
+            "lmkr": "1",
+            "list": "number2",
+            "start": "5",
+            "origin-start": "5",
+            "ol-id": "vSxvSaHY"
+          },
+          "insert": "*"
+        },
+        {
+          "insert": "Select \"Reset Password\" (it should reset the password).\n"
+        },
+        {
+          "attributes": {
+            "aceTable": "rssgkievborspckr2iy3r8vw02ym2blaen csh5g310jaoicfeubaqlv2d83wug8lhewq"
+          },
+          "insert": "*"
+        },
+        {
+          "insert": "\n"
+        },
+        {
+          "attributes": {
+            "lmkr": "1",
+            "align": "center"
+          },
+          "insert": "*"
+        },
+        {
+          "insert": " ",
+          "attributes": {
+            "id": "ZHkB8LET",
+            "image": "true",
+            "fileType": "image",
+            "fileSize": "0",
+            "canDownload": "true",
+            "fileUri": "tos-useast5-i-fsvlofm1vi-tx/a09d1178d3c247c9a9617775856c6d26",
+            "fileSrc": "https://p16-oec-university-ttp-sign.tiktokcdn-us.com/tos-useast5-i-fsvlofm1vi-tx/a09d1178d3c247c9a9617775856c6d26~tplv-fsvlofm1vi-image.png?lk3s=5d1a069b&x-expires=2069975710&x-signature=Z6iyJFB52pERzfOG56Dm6upsiKc%3D"
+          }
+        },
+        {
+          "insert": "\n"
+        },
+        {
+          "attributes": {
+            "lmkr": "1",
+            "heading": "h1"
+          },
+          "insert": "*"
+        },
+        {
+          "insert": "Signing up on the platform \n"
+        },
+        {
+          "attributes": {
+            "lmkr": "1",
+            "heading": "h2"
+          },
+          "insert": "*"
+        },
+        {
+          "insert": "Onboarding - Verification\n"
+        },
+        {
+          "insert": "First, choose \"Individual\" as your business type: \n"
+        },
+        {
+          "attributes": {
+            "italic": "true"
+          },
+          "insert": "Definition of Individual: Selling under your own name, not as a registered busiess"
+        },
+        {
+          "insert": "\n"
+        },
+        {
+          "attributes": {
+            "lmkr": "1",
+            "align": "left"
+          },
+          "insert": "*"
+        },
+        {
+          "insert": " ",
+          "attributes": {
+            "id": "ag5q2Yjk",
+            "image": "true",
+            "fileType": "image",
+            "fileSize": "0",
+            "canDownload": "true",
+            "fileUri": "tos-useast5-i-fsvlofm1vi-tx/80b203a8154b409da23f38196c43ec91",
+            "fileSrc": "https://p16-oec-university-ttp-sign.tiktokcdn-us.com/tos-useast5-i-fsvlofm1vi-tx/80b203a8154b409da23f38196c43ec91~tplv-fsvlofm1vi-image.png?lk3s=5d1a069b&x-expires=2069975711&x-signature=j%2BQFRLATBam%2BcCFA%2BYN96hDtS3U%3D"
+          }
+        },
+        {
+          "insert": "\n"
+        },
+        {
+          "insert": "After the business type is chosen, you must provide a few essential documents before finalizing the onboarding process.\n"
+        },
+        {
+          "attributes": {
+            "lmkr": "1",
+            "heading": "h2"
+          },
+          "insert": "*"
+        },
+        {
+          "insert": "Provide Account Owners Infromation\n"
+        },
+        {
+          "insert": "Individual who wants to conduct business on TikTok Shop must have their account owner's (business representative's) information verified. \n"
+        },
+        {
+          "attributes": {
+            "lmkr": "1",
+            "align": "left"
+          },
+          "insert": "*"
+        },
+        {
+          "insert": "For individuals, a"
+        },
+        {
+          "attributes": {
+            "bold": "true"
+          },
+          "insert": " US Passport/Passport Card, US Drivers License, State ID, or Permanent Resident Card"
+        },
+        {
+          "insert": " is required, as well as the "
+        },
+        {
+          "attributes": {
+            "bold": "true"
+          },
+          "insert": "last 4 digits of SSN or ITIN"
+        },
+        {
+          "insert": "\n"
+        },
+        {
+          "attributes": {
+            "italic": "true",
+            "bold": "true"
+          },
+          "insert": "Note"
+        },
+        {
+          "attributes": {
+            "italic": "true"
+          },
+          "insert": ": Please make sure the information you provide is exactly the same as on your ID"
+        },
+        {
+          "insert": "\n"
+        },
+        {
+          "attributes": {
+            "aceTable": "rs0tythqy2bidglw5cauk10b1alu7ptye2 csyhwu5yc15n8nzau7v46bio5sdtltgucg"
+          },
+          "insert": "*"
+        },
+        {
+          "insert": "\n"
+        },
+        {
+          "insert": "According to US regulations, all sellers must display their business address to consumers on the Product Detail Page.\n"
+        },
+        {
+          "attributes": {
+            "align": "left",
+            "lmkr": "1",
+            "list": "bullet1",
+            "start": "1",
+            "origin-start": "1"
+          },
+          "insert": "*"
+        },
+        {
+          "insert": "If the address entered is your residential address, please select the 'Certify' checkbox on the page. With this, the platform will only display partial addresses.\n"
+        },
+        {
+          "attributes": {
+            "lmkr": "1",
+            "heading": "h3"
+          },
+          "insert": "*"
+        },
+        {
+          "insert": "Set Up Your Shop Preference\n"
+        },
+        {
+          "attributes": {
+            "align": "left",
+            "lmkr": "1",
+            "list": "bullet1",
+            "start": "1",
+            "origin-start": "1"
+          },
+          "insert": "*"
+        },
+        {
+          "insert": "Create a shop name, which will be displayed to consumers. Tips for creating a shop name are:\n"
+        },
+        {
+          "attributes": {
+            "align": "left",
+            "lmkr": "1",
+            "list": "bullet2",
+            "start": "1",
+            "origin-start": "1"
+          },
+          "insert": "*"
+        },
+        {
+          "insert": "Choose a creative shop name that will allow consumers to recognise your business.\n"
+        },
+        {
+          "attributes": {
+            "align": "left",
+            "lmkr": "1",
+            "list": "bullet3",
+            "start": "1",
+            "origin-start": "1"
+          },
+          "insert": "*"
+        },
+        {
+          "insert": "Draw inspiration from branding, products, and anything that reflects your individual style.\n"
+        },
+        {
+          "attributes": {
+            "align": "left",
+            "lmkr": "1",
+            "list": "bullet2",
+            "start": "1",
+            "origin-start": "1"
+          },
+          "insert": "*"
+        },
+        {
+          "insert": "Use letters (a-z, A-Z), numbers and special characters, but you cannot have only numbers or special characters as the shop name.\n"
+        },
+        {
+          "attributes": {
+            "align": "left",
+            "lmkr": "1",
+            "list": "bullet3",
+            "start": "1",
+            "origin-start": "1"
+          },
+          "insert": "*"
+        },
+        {
+          "insert": "Avoid nonsensical shop names\n"
+        },
+        {
+          "attributes": {
+            "align": "left",
+            "lmkr": "1",
+            "list": "bullet2",
+            "start": "1",
+            "origin-start": "1"
+          },
+          "insert": "*"
+        },
+        {
+          "attributes": {
+            "bold": "true"
+          },
+          "insert": "Do not"
+        },
+        {
+          "insert": " use \"flagship\" or \"official\" in the name.\n"
+        },
+        {
+          "attributes": {
+            "align": "left",
+            "lmkr": "1",
+            "list": "bullet2",
+            "start": "1",
+            "origin-start": "1"
+          },
+          "insert": "*"
+        },
+        {
+          "insert": "Change your shop name later if necessary.\n"
+        },
+        {
+          "attributes": {
+            "align": "left",
+            "lmkr": "1",
+            "list": "bullet1",
+            "start": "1",
+            "origin-start": "1"
+          },
+          "insert": "*"
+        },
+        {
+          "insert": "Select a primary product/service type.\n"
+        },
+        {
+          "attributes": {
+            "align": "left",
+            "lmkr": "1",
+            "list": "bullet2",
+            "start": "1",
+            "origin-start": "1"
+          },
+          "insert": "*"
+        },
+        {
+          "insert": "Choose the category that best describes the products and services you provide. This will not affect your future business activities and will only be used for completing the registration process.\n"
+        },
+        {
+          "attributes": {
+            "align": "left",
+            "lmkr": "1",
+            "list": "bullet1",
+            "start": "1",
+            "origin-start": "1"
+          },
+          "insert": "*"
+        },
+        {
+          "insert": "Add contact information for verification purposes\n"
+        },
+        {
+          "attributes": {
+            "lmkr": "1",
+            "align": "center"
+          },
+          "insert": "*"
+        },
+        {
+          "insert": " ",
+          "attributes": {
+            "id": "sS0rDFto",
+            "image": "true",
+            "fileType": "image",
+            "fileSize": "0",
+            "canDownload": "true",
+            "fileUri": "tos-useast5-i-fsvlofm1vi-tx/0559c792df0e4e1d83278dc21d47447f",
+            "fileSrc": "https://p16-oec-university-ttp-sign.tiktokcdn-us.com/tos-useast5-i-fsvlofm1vi-tx/0559c792df0e4e1d83278dc21d47447f~tplv-fsvlofm1vi-image.png?lk3s=5d1a069b&x-expires=2069975712&x-signature=wWLhfdXNdP0xOla3NMHYDA%2FzrPY%3D"
+          }
+        },
+        {
+          "insert": "\n"
+        },
+        {
+          "attributes": {
+            "lmkr": "1",
+            "heading": "h1"
+          },
+          "insert": "*"
+        },
+        {
+          "insert": "Submitting your seller information\n"
+        },
+        {
+          "insert": "While on the "
+        },
+        {
+          "attributes": {
+            "bold": "true"
+          },
+          "insert": "Review Application"
+        },
+        {
+          "insert": " page, if your proof of address information/documentation needs to be edited, select the '"
+        },
+        {
+          "attributes": {
+            "bold": "true"
+          },
+          "insert": "upload documents'"
+        },
+        {
+          "insert": " link.\n"
+        },
+        {
+          "insert": "Under the '"
+        },
+        {
+          "attributes": {
+            "bold": "true"
+          },
+          "insert": "Primary Representative"
+        },
+        {
+          "insert": "' section, you'll see a green checkmark next to the details that are verified and ready to submit. If there's an issue and the information couldn’t be verified, a yellow caution symbol will appear, letting you know that you need to review and fix it or provide required documentation, before submitting.\n"
+        },
+        {
+          "insert": "If you encounter the yellow caution symbol, you will need to review and adjust the information or documentation. In order to submit, you must have all four fields (Legal name, Date of birth, Residential address, and SSN) verified or provide the required documents. \n"
+        },
+        {
+          "attributes": {
+            "align": "left",
+            "lmkr": "1",
+            "list": "bullet1",
+            "start": "1",
+            "origin-start": "1"
+          },
+          "insert": "*"
+        },
+        {
+          "attributes": {
+            "bold": "true"
+          },
+          "insert": "Legal name"
+        },
+        {
+          "insert": " and "
+        },
+        {
+          "attributes": {
+            "bold": "true"
+          },
+          "insert": "Date of birth"
+        },
+        {
+          "insert": " must match the ID you are using to sign up.\n"
+        },
+        {
+          "attributes": {
+            "align": "left",
+            "lmkr": "1",
+            "list": "bullet1",
+            "start": "1",
+            "origin-start": "1"
+          },
+          "insert": "*"
+        },
+        {
+          "attributes": {
+            "bold": "true"
+          },
+          "insert": "Residential address"
+        },
+        {
+          "insert": " must match what is on the proof of address documentation.\n"
+        },
+        {
+          "attributes": {
+            "align": "left",
+            "lmkr": "1",
+            "list": "bullet2",
+            "start": "1",
+            "origin-start": "1"
+          },
+          "insert": "*"
+        },
+        {
+          "insert": "See "
+        },
+        {
+          "attributes": {
+            "hyperlink": "{\"href\":\"https://seller-us.tiktok.com/university/course?learning_id=8525773560645419&content_id=7750756652844842&default_language=en&identity=1&anchor_link=EBE400CD\",\"linkId\":\"KzQRJknf7I\"}"
+          },
+          "insert": "Learn How to Boost Sales | TikTok Shop Academy | United States"
+        },
+        {
+          "insert": " for guidance on which documents are accepted. \n"
+        },
+        {
+          "attributes": {
+            "align": "left",
+            "lmkr": "1",
+            "list": "bullet1",
+            "start": "1",
+            "origin-start": "1"
+          },
+          "insert": "*"
+        },
+        {
+          "attributes": {
+            "bold": "true"
+          },
+          "insert": "SSN "
+        },
+        {
+          "insert": "must be the one legally assigned to the Primary Representative.\n"
+        },
+        {
+          "attributes": {
+            "lmkr": "1",
+            "align": "center"
+          },
+          "insert": "*"
+        },
+        {
+          "insert": " ",
+          "attributes": {
+            "id": "Mw93w7v9",
+            "image": "true",
+            "fileType": "image",
+            "fileSize": "0",
+            "canDownload": "true",
+            "fileUri": "tos-useast5-i-fsvlofm1vi-tx/08dfb695f1014e6aad5b30373a0e0d97",
+            "fileSrc": "https://p16-oec-university-ttp-sign.tiktokcdn-us.com/tos-useast5-i-fsvlofm1vi-tx/08dfb695f1014e6aad5b30373a0e0d97~tplv-fsvlofm1vi-image.png?lk3s=5d1a069b&x-expires=2069975714&x-signature=jalv4MJ8PCCesyJd7oH87jW6meU%3D"
+          }
+        },
+        {
+          "insert": "\n"
+        },
+        {
+          "insert": "\n"
+        },
+        {
+          "insert": "If any fields are not able to be verified, we recommend editing "
+        },
+        {
+          "attributes": {
+            "bold": "true"
+          },
+          "insert": "Primary representative "
+        },
+        {
+          "insert": "information. \n"
+        },
+        {
+          "insert": "Use the sections below for guidance on editing your information and/or uploading documents. \n"
+        },
+        {
+          "insert": "\n"
+        },
+        {
+          "attributes": {
+            "lmkr": "1",
+            "heading": "h2"
+          },
+          "insert": "*"
+        },
+        {
+          "insert": "Editing your seller information \n"
+        },
+        {
+          "insert": "If your information needs to be edited, click the '"
+        },
+        {
+          "attributes": {
+            "bold": "true"
+          },
+          "insert": "edit your information"
+        },
+        {
+          "insert": "' link or use the '"
+        },
+        {
+          "attributes": {
+            "bold": "true"
+          },
+          "insert": "Edit"
+        },
+        {
+          "insert": "' button located in the top right corner on the Review Application Page.\n"
+        },
+        {
+          "insert": "You will then need to fill out the information to ensure it meets the requirements in the section above.\n"
+        },
+        {
+          "insert": "\n"
+        },
+        {
+          "insert": "Remember:\n"
+        },
+        {
+          "attributes": {
+            "lmkr": "1",
+            "list": "bullet1",
+            "start": "1",
+            "origin-start": "1"
+          },
+          "insert": "*"
+        },
+        {
+          "insert": "The "
+        },
+        {
+          "attributes": {
+            "bold": "true"
+          },
+          "insert": "Legal name"
+        },
+        {
+          "insert": " and"
+        },
+        {
+          "attributes": {
+            "bold": "true"
+          },
+          "insert": " Date of birth "
+        },
+        {
+          "insert": "must match with the ID that you used to sign up. \n"
+        },
+        {
+          "attributes": {
+            "lmkr": "1",
+            "list": "bullet1",
+            "start": "1",
+            "origin-start": "1"
+          },
+          "insert": "*"
+        },
+        {
+          "insert": "The "
+        },
+        {
+          "attributes": {
+            "bold": "true"
+          },
+          "insert": "Residential address"
+        },
+        {
+          "insert": " must match what is on your"
+        },
+        {
+          "attributes": {
+            "bold": "true"
+          },
+          "insert": " 'Proof of address'"
+        },
+        {
+          "insert": " documents.\n"
+        },
+        {
+          "attributes": {
+            "lmkr": "1",
+            "align": "center"
+          },
+          "insert": "*"
+        },
+        {
+          "insert": " ",
+          "attributes": {
+            "id": "FVOBYJsP",
+            "image": "true",
+            "fileType": "image",
+            "fileSize": "0",
+            "canDownload": "true",
+            "fileUri": "tos-useast5-i-fsvlofm1vi-tx/6d01f96b00664bacbd3b50d5b688b305",
+            "fileSrc": "https://p16-oec-university-ttp-sign.tiktokcdn-us.com/tos-useast5-i-fsvlofm1vi-tx/6d01f96b00664bacbd3b50d5b688b305~tplv-fsvlofm1vi-image.png?lk3s=5d1a069b&x-expires=2069975715&x-signature=j%2Bnn8WWhwngvM6uRq9X1RKZuAu8%3D"
+          }
+        },
+        {
+          "insert": "\n"
+        },
+        {
+          "attributes": {
+            "lmkr": "1",
+            "heading": "h2"
+          },
+          "insert": "*"
+        },
+        {
+          "insert": "Uploading your proof of address documents \n"
+        },
+        {
+          "insert": "While in the Review Application page, if your proof of address information/documentation needs to be edited, select the '"
+        },
+        {
+          "attributes": {
+            "bold": "true"
+          },
+          "insert": "upload documents"
+        },
+        {
+          "insert": "' link. Next, you will be prompted to upload a document for our specialists to review. Follow the guidelines below to submit document uploads. \n"
+        },
+        {
+          "insert": "\n"
+        },
+        {
+          "insert": "Under the '"
+        },
+        {
+          "attributes": {
+            "bold": "true"
+          },
+          "insert": "Upload documents section"
+        },
+        {
+          "insert": "', you may be prompted to submit a "
+        },
+        {
+          "attributes": {
+            "bold": "true"
+          },
+          "insert": "Proof of address"
+        },
+        {
+          "insert": " and/or"
+        },
+        {
+          "attributes": {
+            "bold": "true"
+          },
+          "insert": " ID verification"
+        },
+        {
+          "insert": " submission. Upload your documentation using the '"
+        },
+        {
+          "attributes": {
+            "bold": "true"
+          },
+          "insert": "Upload file"
+        },
+        {
+          "insert": "' option under the corresponding section (see image below). \n"
+        },
+        {
+          "insert": "\n"
+        },
+        {
+          "attributes": {
+            "lmkr": "1",
+            "align": "left"
+          },
+          "insert": "*"
+        },
+        {
+          "insert": " ",
+          "attributes": {
+            "id": "p2DGoavJ",
+            "image": "true",
+            "fileType": "image",
+            "fileSize": "0",
+            "canDownload": "true",
+            "fileUri": "tos-useast5-i-fsvlofm1vi-tx/7ea35d0b8dfa42e6a51bf14a01e8ef33",
+            "fileSrc": "https://p16-oec-university-ttp-sign.tiktokcdn-us.com/tos-useast5-i-fsvlofm1vi-tx/7ea35d0b8dfa42e6a51bf14a01e8ef33~tplv-fsvlofm1vi-image.png?lk3s=5d1a069b&x-expires=2069975712&x-signature=luc9FG9enLlILq%2FqmSYlXXh%2BRcU%3D"
+          }
+        },
+        {
+          "insert": "\n"
+        },
+        {
+          "insert": "\n"
+        },
+        {
+          "insert": "Once uploaded, ensure you check the box signifying that the documents that were uploaded match the information entered in the Primary representative section (see image below). \n"
+        },
+        {
+          "attributes": {
+            "lmkr": "1",
+            "list": "bullet1",
+            "start": "1",
+            "origin-start": "1"
+          },
+          "insert": "*"
+        },
+        {
+          "insert": "If the information on the documents provided does not match the information in the form, go back and update the "
+        },
+        {
+          "attributes": {
+            "bold": "true"
+          },
+          "insert": "Primary representative"
+        },
+        {
+          "insert": " section to make sure everything matches correctly before submitting.\n"
+        },
+        {
+          "attributes": {
+            "lmkr": "1",
+            "list": "bullet1",
+            "start": "1",
+            "origin-start": "1"
+          },
+          "insert": "*"
+        },
+        {
+          "insert": "Click the 'confirmation' below when done. \n"
+        },
+        {
+          "attributes": {
+            "lmkr": "1",
+            "align": "left"
+          },
+          "insert": "*"
+        },
+        {
+          "insert": " ",
+          "attributes": {
+            "id": "UbKrnw8U",
+            "image": "true",
+            "fileType": "image",
+            "fileSize": "0",
+            "canDownload": "true",
+            "fileUri": "tos-useast5-i-fsvlofm1vi-tx/f9a7b08d5a3341f78fafc34ec42b7cd2",
+            "fileSrc": "https://p16-oec-university-ttp-sign.tiktokcdn-us.com/tos-useast5-i-fsvlofm1vi-tx/f9a7b08d5a3341f78fafc34ec42b7cd2~tplv-fsvlofm1vi-image.png?lk3s=5d1a069b&x-expires=2069975710&x-signature=tYQvuRR0F91D3rOjxhkMNeQpKXM%3D"
+          }
+        },
+        {
+          "insert": "\n"
+        },
+        {
+          "attributes": {
+            "lmkr": "1",
+            "heading": "h2"
+          },
+          "insert": "*"
+        },
+        {
+          "insert": "Final Submission \n"
+        },
+        {
+          "insert": "If all information and documentation is verified, or if you provided required documentation, you will see the green checkmarks next to all areas. Additionally, a '"
+        },
+        {
+          "attributes": {
+            "bold": "true"
+          },
+          "insert": "Information verified"
+        },
+        {
+          "insert": "' banner will appear at the bottom of the Primary representative section (see image below). \n"
+        },
+        {
+          "insert": "When done and all information has been verified, select the '"
+        },
+        {
+          "attributes": {
+            "bold": "true"
+          },
+          "insert": "Submit'"
+        },
+        {
+          "insert": " button on the bottom right of the page. \n"
+        },
+        {
+          "attributes": {
+            "lmkr": "1",
+            "align": "left"
+          },
+          "insert": "*"
+        },
+        {
+          "insert": " ",
+          "attributes": {
+            "id": "7bNMFYmj",
+            "image": "true",
+            "fileType": "image",
+            "fileSize": "0",
+            "canDownload": "true",
+            "fileUri": "tos-useast5-i-fsvlofm1vi-tx/fd0de90ff8f84802ad55bb6803c43659",
+            "fileSrc": "https://p16-oec-university-ttp-sign.tiktokcdn-us.com/tos-useast5-i-fsvlofm1vi-tx/fd0de90ff8f84802ad55bb6803c43659~tplv-fsvlofm1vi-image.png?lk3s=5d1a069b&x-expires=2069975712&x-signature=eZIYFtjta6gd3Plydc9Y46ulfhc%3D"
+          }
+        },
+        {
+          "insert": "\n"
+        },
+        {
+          "insert": "\n"
+        }
+      ],
+      "zoneId": "0",
+      "zoneType": "Z"
+    },
+    "xr1jwmdcc87bfpmn0p3tcjd7zser63k2t1hxc1so6smvfvi4g95jct68kgjb78jgn9pcw7": {
+      "ops": [
+        {
+          "attributes": {
+            "fontsize": "10pt",
+            "bold": "true"
+          },
+          "insert": " Option 1 - log in with SMS Code"
+        },
+        {
+          "insert": "\n"
+        }
+      ],
+      "zoneId": "xr1jwmdcc87bfpmn0p3tcjd7zser63k2t1hxc1so6smvfvi4g95jct68kgjb78jgn9pcw7",
+      "zoneType": "Z"
+    },
+    "xr1jwmdcc87bfpmn0p3tcjd7zser63k2t1hxc14k197s8jq08can70b6bl9k0dlyz37esh": {
+      "ops": [
+        {
+          "attributes": {
+            "fontsize": "10pt",
+            "bold": "true"
+          },
+          "insert": "Option 2 - Reset your password (Phone)"
+        },
+        {
+          "insert": "\n"
+        }
+      ],
+      "zoneId": "xr1jwmdcc87bfpmn0p3tcjd7zser63k2t1hxc14k197s8jq08can70b6bl9k0dlyz37esh",
+      "zoneType": "Z"
+    },
+    "xr10o11cty8clhh0f4lpvuu9436ktvzh4z2xc1so6smvfvi4g95jct68kgjb78jgn9pcw7": {
+      "ops": [
+        {
+          "attributes": {
+            "fontsize": "10pt"
+          },
+          "insert": " "
+        },
+        {
+          "insert": "\n"
+        },
+        {
+          "attributes": {
+            "lmkr": "1",
+            "align": "center"
+          },
+          "insert": "*"
+        },
+        {
+          "insert": " ",
+          "attributes": {
+            "fontsize": "10pt",
+            "id": "h2AVEdIF",
+            "image": "true",
+            "fileType": "image",
+            "fileSize": "0",
+            "canDownload": "true",
+            "fileUri": "tos-useast5-i-fsvlofm1vi-tx/00a0b7a99f2145ff84aff0da70292f4b",
+            "fileSrc": "https://p16-oec-university-ttp-sign.tiktokcdn-us.com/tos-useast5-i-fsvlofm1vi-tx/00a0b7a99f2145ff84aff0da70292f4b~tplv-fsvlofm1vi-image.jpeg?lk3s=5d1a069b&x-expires=2069975711&x-signature=at%2F0Nux1XcNXhgXGmVCxtHvlCNE%3D"
+          }
+        },
+        {
+          "insert": "\n"
+        },
+        {
+          "attributes": {
+            "lmkr": "1",
+            "align": "center"
+          },
+          "insert": "*"
+        },
+        {
+          "insert": " ",
+          "attributes": {
+            "fontsize": "10pt",
+            "id": "GLb4Zgdy",
+            "image": "true",
+            "fileType": "image",
+            "fileSize": "0",
+            "canDownload": "true",
+            "fileUri": "tos-useast5-i-fsvlofm1vi-tx/c327b833c61945c8ab1437843cfc72e8",
+            "fileSrc": "https://p16-oec-university-ttp-sign.tiktokcdn-us.com/tos-useast5-i-fsvlofm1vi-tx/c327b833c61945c8ab1437843cfc72e8~tplv-fsvlofm1vi-image.jpeg?lk3s=5d1a069b&x-expires=2069975712&x-signature=4zF2k%2FJ35KQ0LRn53QuPfU1Ph5U%3D"
+          }
+        },
+        {
+          "insert": "\n"
+        },
+        {
+          "insert": "\n"
+        }
+      ],
+      "zoneId": "xr10o11cty8clhh0f4lpvuu9436ktvzh4z2xc1so6smvfvi4g95jct68kgjb78jgn9pcw7",
+      "zoneType": "Z"
+    },
+    "xr10o11cty8clhh0f4lpvuu9436ktvzh4z2xc14k197s8jq08can70b6bl9k0dlyz37esh": {
+      "ops": [
+        {
+          "attributes": {
+            "lmkr": "1",
+            "align": "center"
+          },
+          "insert": "*"
+        },
+        {
+          "insert": " ",
+          "attributes": {
+            "fontsize": "10pt",
+            "id": "5GrHc89z",
+            "image": "true",
+            "fileType": "image",
+            "fileSize": "0",
+            "canDownload": "true",
+            "fileUri": "tos-useast5-i-fsvlofm1vi-tx/18b5d309a738460ea0caf952abfc8f55",
+            "fileSrc": "https://p16-oec-university-ttp-sign.tiktokcdn-us.com/tos-useast5-i-fsvlofm1vi-tx/18b5d309a738460ea0caf952abfc8f55~tplv-fsvlofm1vi-image.jpeg?lk3s=5d1a069b&x-expires=2069975710&x-signature=UWWnJuXVu2l3%2BK5YO0vipSuL68k%3D"
+          }
+        },
+        {
+          "insert": "\n"
+        },
+        {
+          "attributes": {
+            "lmkr": "1",
+            "align": "center"
+          },
+          "insert": "*"
+        },
+        {
+          "insert": " ",
+          "attributes": {
+            "fontsize": "10pt",
+            "id": "3S5Mvpgj",
+            "image": "true",
+            "fileType": "image",
+            "fileSize": "0",
+            "canDownload": "true",
+            "fileUri": "tos-useast5-i-fsvlofm1vi-tx/7951bc53b65d46f99d16b68c32beedf0",
+            "fileSrc": "https://p16-oec-university-ttp-sign.tiktokcdn-us.com/tos-useast5-i-fsvlofm1vi-tx/7951bc53b65d46f99d16b68c32beedf0~tplv-fsvlofm1vi-image.png?lk3s=5d1a069b&x-expires=2069975713&x-signature=eWMxEely3WjVwKFFw1xKmReg4nI%3D"
+          }
+        },
+        {
+          "insert": "\n"
+        },
+        {
+          "insert": "\n"
+        },
+        {
+          "insert": "\n"
+        }
+      ],
+      "zoneId": "xr10o11cty8clhh0f4lpvuu9436ktvzh4z2xc14k197s8jq08can70b6bl9k0dlyz37esh",
+      "zoneType": "Z"
+    },
+    "rs4rqfh3zfimd18e2tlkjvi9pv04n2e9wa": {
+      "ops": [
+        {
+          "attributes": {
+            "rowHeight": "39"
+          },
+          "insert": {
+            "id": "r1jwmdcc87bfpmn0p3tcjd7zser63k2t1h"
+          }
+        },
+        {
+          "attributes": {
+            "rowHeight": "39"
+          },
+          "insert": {
+            "id": "r10o11cty8clhh0f4lpvuu9436ktvzh4z2"
+          }
+        }
+      ],
+      "zoneId": "rs4rqfh3zfimd18e2tlkjvi9pv04n2e9wa",
+      "zoneType": "R"
+    },
+    "csvfvlfzk5f8ymmj451ayv36yz6dpgl5ou": {
+      "ops": [
+        {
+          "attributes": {
+            "colWidth": "381"
+          },
+          "insert": {
+            "id": "c1so6smvfvi4g95jct68kgjb78jgn9pcw7"
+          }
+        },
+        {
+          "attributes": {
+            "colWidth": "371"
+          },
+          "insert": {
+            "id": "c14k197s8jq08can70b6bl9k0dlyz37esh"
+          }
+        }
+      ],
+      "zoneId": "csvfvlfzk5f8ymmj451ayv36yz6dpgl5ou",
+      "zoneType": "C"
+    },
+    "xr1hkklos9ge04yuvqeip7rpybo8tgnkymrxc1yl3uuke0k7v5zqkrwhr4z5soqrcr67iu": {
+      "ops": [
+        {
+          "attributes": {
+            "fontsize": "10pt",
+            "bold": "true"
+          },
+          "insert": "Option 3 - Reset your password (Email address)"
+        },
+        {
+          "insert": "\n"
+        }
+      ],
+      "zoneId": "xr1hkklos9ge04yuvqeip7rpybo8tgnkymrxc1yl3uuke0k7v5zqkrwhr4z5soqrcr67iu",
+      "zoneType": "Z"
+    },
+    "xr13ss27esh1hzt52zo3te2r9ty9i7jeg0exc1yl3uuke0k7v5zqkrwhr4z5soqrcr67iu": {
+      "ops": [
+        {
+          "attributes": {
+            "lmkr": "1",
+            "align": "center"
+          },
+          "insert": "*"
+        },
+        {
+          "insert": " ",
+          "attributes": {
+            "fontsize": "10pt",
+            "id": "9fDREEXQ",
+            "image": "true",
+            "fileType": "image",
+            "fileSize": "0",
+            "canDownload": "true",
+            "fileUri": "tos-useast5-i-fsvlofm1vi-tx/41bff92413294448bdd987273f01b9f6",
+            "fileSrc": "https://p16-oec-university-ttp-sign.tiktokcdn-us.com/tos-useast5-i-fsvlofm1vi-tx/41bff92413294448bdd987273f01b9f6~tplv-fsvlofm1vi-image.jpeg?lk3s=5d1a069b&x-expires=2069975711&x-signature=o2txv1oy17KH5ZX0qpUDx6t9SIg%3D"
+          }
+        },
+        {
+          "insert": "\n"
+        },
+        {
+          "attributes": {
+            "lmkr": "1",
+            "align": "center"
+          },
+          "insert": "*"
+        },
+        {
+          "insert": " ",
+          "attributes": {
+            "fontsize": "10pt",
+            "id": "DRB55X64",
+            "image": "true",
+            "fileType": "image",
+            "fileSize": "0",
+            "canDownload": "true",
+            "fileUri": "tos-useast5-i-fsvlofm1vi-tx/d3c96e62f88c41deb573e0dbd3425f46",
+            "fileSrc": "https://p16-oec-university-ttp-sign.tiktokcdn-us.com/tos-useast5-i-fsvlofm1vi-tx/d3c96e62f88c41deb573e0dbd3425f46~tplv-fsvlofm1vi-image.png?lk3s=5d1a069b&x-expires=2069975711&x-signature=I6lNO9iP3AL8oc6LP0AuM4lyYRA%3D"
+          }
+        },
+        {
+          "insert": "\n"
+        },
+        {
+          "insert": "\n"
+        }
+      ],
+      "zoneId": "xr13ss27esh1hzt52zo3te2r9ty9i7jeg0exc1yl3uuke0k7v5zqkrwhr4z5soqrcr67iu",
+      "zoneType": "Z"
+    },
+    "rssgkievborspckr2iy3r8vw02ym2blaen": {
+      "ops": [
+        {
+          "attributes": {
+            "rowHeight": "39"
+          },
+          "insert": {
+            "id": "r1hkklos9ge04yuvqeip7rpybo8tgnkymr"
+          }
+        },
+        {
+          "attributes": {
+            "rowHeight": "39"
+          },
+          "insert": {
+            "id": "r13ss27esh1hzt52zo3te2r9ty9i7jeg0e"
+          }
+        }
+      ],
+      "zoneId": "rssgkievborspckr2iy3r8vw02ym2blaen",
+      "zoneType": "R"
+    },
+    "csh5g310jaoicfeubaqlv2d83wug8lhewq": {
+      "ops": [
+        {
+          "attributes": {
+            "colWidth": "371"
+          },
+          "insert": {
+            "id": "c1yl3uuke0k7v5zqkrwhr4z5soqrcr67iu"
+          }
+        }
+      ],
+      "zoneId": "csh5g310jaoicfeubaqlv2d83wug8lhewq",
+      "zoneType": "C"
+    },
+    "xr11dzwpkrfwoijefq16dlhv6c66r41uk8cxc1mb3jgkfc9ia33ss8ybbn5f3806t4czm7": {
+      "ops": [
+        {
+          "attributes": {
+            "fontsize": "10pt",
+            "bold": "true"
+          },
+          "insert": "Individual"
+        },
+        {
+          "insert": "\n"
+        }
+      ],
+      "zoneId": "xr11dzwpkrfwoijefq16dlhv6c66r41uk8cxc1mb3jgkfc9ia33ss8ybbn5f3806t4czm7",
+      "zoneType": "Z"
+    },
+    "xr18ygp2ts2fq3a757zo5roish6oht94d8vxc1mb3jgkfc9ia33ss8ybbn5f3806t4czm7": {
+      "ops": [
+        {
+          "attributes": {
+            "fontsize": "10pt"
+          },
+          "insert": "Upload the front side of your US Passport or US Driver License"
+        },
+        {
+          "insert": "\n"
+        },
+        {
+          "attributes": {
+            "align": "left",
+            "lmkr": "1",
+            "list": "bullet1",
+            "start": "1",
+            "origin-start": "1"
+          },
+          "insert": "*"
+        },
+        {
+          "attributes": {
+            "fontsize": "10pt"
+          },
+          "insert": "Legal name of the person"
+        },
+        {
+          "insert": "\n"
+        },
+        {
+          "attributes": {
+            "align": "left",
+            "lmkr": "1",
+            "list": "bullet1",
+            "start": "1",
+            "origin-start": "1"
+          },
+          "insert": "*"
+        },
+        {
+          "attributes": {
+            "fontsize": "10pt"
+          },
+          "insert": "Date of birth"
+        },
+        {
+          "insert": "\n"
+        },
+        {
+          "attributes": {
+            "align": "left",
+            "lmkr": "1",
+            "list": "bullet1",
+            "start": "1",
+            "origin-start": "1"
+          },
+          "insert": "*"
+        },
+        {
+          "attributes": {
+            "fontsize": "10pt"
+          },
+          "insert": "ID number"
+        },
+        {
+          "insert": "\n"
+        },
+        {
+          "attributes": {
+            "align": "left",
+            "lmkr": "1",
+            "list": "bullet1",
+            "start": "1",
+            "origin-start": "1"
+          },
+          "insert": "*"
+        },
+        {
+          "attributes": {
+            "fontsize": "10pt"
+          },
+          "insert": "Expiration date"
+        },
+        {
+          "insert": "\n"
+        },
+        {
+          "attributes": {
+            "align": "left",
+            "lmkr": "1",
+            "list": "bullet1",
+            "start": "1",
+            "origin-start": "1"
+          },
+          "insert": "*"
+        },
+        {
+          "attributes": {
+            "fontsize": "10pt"
+          },
+          "insert": "Residential address"
+        },
+        {
+          "insert": "\n"
+        },
+        {
+          "attributes": {
+            "align": "left",
+            "lmkr": "1",
+            "list": "bullet1",
+            "start": "1",
+            "origin-start": "1"
+          },
+          "insert": "*"
+        },
+        {
+          "attributes": {
+            "fontsize": "10pt"
+          },
+          "insert": "Last 4 digits of SSN or ITIN"
+        },
+        {
+          "insert": "\n"
+        },
+        {
+          "attributes": {
+            "lmkr": "1",
+            "align": "center"
+          },
+          "insert": "*"
+        },
+        {
+          "insert": " ",
+          "attributes": {
+            "fontsize": "10pt",
+            "id": "ezXQ9Gbz",
+            "image": "true",
+            "fileType": "image",
+            "fileSize": "0",
+            "canDownload": "true",
+            "fileUri": "tos-useast5-i-fsvlofm1vi-tx/ced85639f45b418d908e334c33f4b3a4",
+            "fileSrc": "https://p16-oec-university-ttp-sign.tiktokcdn-us.com/tos-useast5-i-fsvlofm1vi-tx/ced85639f45b418d908e334c33f4b3a4~tplv-fsvlofm1vi-image.png?lk3s=5d1a069b&x-expires=2069975712&x-signature=EVNPcQAtqfRgHOD9XUoSrU%2BWSTA%3D"
+          }
+        },
+        {
+          "insert": "\n"
+        }
+      ],
+      "zoneId": "xr18ygp2ts2fq3a757zo5roish6oht94d8vxc1mb3jgkfc9ia33ss8ybbn5f3806t4czm7",
+      "zoneType": "Z"
+    },
+    "rs0tythqy2bidglw5cauk10b1alu7ptye2": {
+      "ops": [
+        {
+          "attributes": {
+            "rowHeight": "39"
+          },
+          "insert": {
+            "id": "r11dzwpkrfwoijefq16dlhv6c66r41uk8c"
+          }
+        },
+        {
+          "attributes": {
+            "rowHeight": "39"
+          },
+          "insert": {
+            "id": "r18ygp2ts2fq3a757zo5roish6oht94d8v"
+          }
+        }
+      ],
+      "zoneId": "rs0tythqy2bidglw5cauk10b1alu7ptye2",
+      "zoneType": "R"
+    },
+    "csyhwu5yc15n8nzau7v46bio5sdtltgucg": {
+      "ops": [
+        {
+          "attributes": {
+            "colWidth": "554"
+          },
+          "insert": {
+            "id": "c1mb3jgkfc9ia33ss8ybbn5f3806t4czm7"
+          }
+        }
+      ],
+      "zoneId": "csyhwu5yc15n8nzau7v46bio5sdtltgucg",
+      "zoneType": "C"
+    }
+  },
+  "attachments": [
+    {
+      "id": "tos-useast5-i-fsvlofm1vi-tx/c44e81046aad47bca96f547292e50ce7",
+      "type": "image",
+      "url": "https://p16-oec-university-ttp-sign.tiktokcdn-us.com/tos-useast5-i-fsvlofm1vi-tx/c44e81046aad47bca96f547292e50ce7~tplv-fsvlofm1vi-image.png?lk3s=5d1a069b&x-expires=2069975710&x-signature=XGq5%2BY6L3MeyPRjxeqdVc2lSef4%3D"
+    },
+    {
+      "id": "tos-useast5-i-fsvlofm1vi-tx/1560fd909c284f29a262db454873611e",
+      "type": "image",
+      "url": "https://p16-oec-university-ttp-sign.tiktokcdn-us.com/tos-useast5-i-fsvlofm1vi-tx/1560fd909c284f29a262db454873611e~tplv-fsvlofm1vi-image.png?lk3s=5d1a069b&x-expires=2069975714&x-signature=ZPmxGQlwbDtvcK826nH6OJYe3j4%3D"
+    },
+    {
+      "id": "tos-useast5-i-fsvlofm1vi-tx/e3226c422cc34a7ca368153b9239d7fc",
+      "type": "image",
+      "url": "https://p16-oec-university-ttp-sign.tiktokcdn-us.com/tos-useast5-i-fsvlofm1vi-tx/e3226c422cc34a7ca368153b9239d7fc~tplv-fsvlofm1vi-image.png?lk3s=5d1a069b&x-expires=2069975714&x-signature=6WLaRjC4xwew7IHuI1nlQzzSGYQ%3D"
+    },
+    {
+      "id": "tos-useast5-i-fsvlofm1vi-tx/037dfa8ab810438284a21787a7c26487",
+      "type": "image",
+      "url": "https://p16-oec-university-ttp-sign.tiktokcdn-us.com/tos-useast5-i-fsvlofm1vi-tx/037dfa8ab810438284a21787a7c26487~tplv-fsvlofm1vi-image.png?lk3s=5d1a069b&x-expires=2069975715&x-signature=lsrx8Xa0aVBvD0m5GSKS1t52MsY%3D"
+    },
+    {
+      "id": "tos-useast5-i-fsvlofm1vi-tx/568b73a06ea2473b8e424a97eb586e0e",
+      "type": "image",
+      "url": "https://p16-oec-university-ttp-sign.tiktokcdn-us.com/tos-useast5-i-fsvlofm1vi-tx/568b73a06ea2473b8e424a97eb586e0e~tplv-fsvlofm1vi-image.png?lk3s=5d1a069b&x-expires=2069975713&x-signature=fAYmje0Tm%2FXzqP1oyYgOsUdh04s%3D"
+    },
+    {
+      "id": "tos-useast5-i-fsvlofm1vi-tx/d1c611498f3d4756a580b96f8384797a",
+      "type": "image",
+      "url": "https://p16-oec-university-ttp-sign.tiktokcdn-us.com/tos-useast5-i-fsvlofm1vi-tx/d1c611498f3d4756a580b96f8384797a~tplv-fsvlofm1vi-image.png?lk3s=5d1a069b&x-expires=2069975714&x-signature=hCA%2B%2B2HFVBCs%2FYxQFYuCs%2F1TLEw%3D"
+    },
+    {
+      "id": "tos-useast5-i-fsvlofm1vi-tx/886a1a5a35424428a1a750490462e054",
+      "type": "image",
+      "url": "https://p16-oec-university-ttp-sign.tiktokcdn-us.com/tos-useast5-i-fsvlofm1vi-tx/886a1a5a35424428a1a750490462e054~tplv-fsvlofm1vi-image.png?lk3s=5d1a069b&x-expires=2069975712&x-signature=WIfiysb4%2FC2GZqgH%2FlMxCYejB88%3D"
+    },
+    {
+      "id": "tos-useast5-i-fsvlofm1vi-tx/c933013fd8a049deae738e07d102980f",
+      "type": "image",
+      "url": "https://p16-oec-university-ttp-sign.tiktokcdn-us.com/tos-useast5-i-fsvlofm1vi-tx/c933013fd8a049deae738e07d102980f~tplv-fsvlofm1vi-image.png?lk3s=5d1a069b&x-expires=2069975713&x-signature=XClmavO9c0k%2Ffqi4oTHW%2BpMjNwA%3D"
+    },
+    {
+      "id": "tos-useast5-i-fsvlofm1vi-tx/a09d1178d3c247c9a9617775856c6d26",
+      "type": "image",
+      "url": "https://p16-oec-university-ttp-sign.tiktokcdn-us.com/tos-useast5-i-fsvlofm1vi-tx/a09d1178d3c247c9a9617775856c6d26~tplv-fsvlofm1vi-image.png?lk3s=5d1a069b&x-expires=2069975710&x-signature=Z6iyJFB52pERzfOG56Dm6upsiKc%3D"
+    },
+    {
+      "id": "tos-useast5-i-fsvlofm1vi-tx/80b203a8154b409da23f38196c43ec91",
+      "type": "image",
+      "url": "https://p16-oec-university-ttp-sign.tiktokcdn-us.com/tos-useast5-i-fsvlofm1vi-tx/80b203a8154b409da23f38196c43ec91~tplv-fsvlofm1vi-image.png?lk3s=5d1a069b&x-expires=2069975711&x-signature=j%2BQFRLATBam%2BcCFA%2BYN96hDtS3U%3D"
+    },
+    {
+      "id": "tos-useast5-i-fsvlofm1vi-tx/0559c792df0e4e1d83278dc21d47447f",
+      "type": "image",
+      "url": "https://p16-oec-university-ttp-sign.tiktokcdn-us.com/tos-useast5-i-fsvlofm1vi-tx/0559c792df0e4e1d83278dc21d47447f~tplv-fsvlofm1vi-image.png?lk3s=5d1a069b&x-expires=2069975712&x-signature=wWLhfdXNdP0xOla3NMHYDA%2FzrPY%3D"
+    },
+    {
+      "id": "tos-useast5-i-fsvlofm1vi-tx/08dfb695f1014e6aad5b30373a0e0d97",
+      "type": "image",
+      "url": "https://p16-oec-university-ttp-sign.tiktokcdn-us.com/tos-useast5-i-fsvlofm1vi-tx/08dfb695f1014e6aad5b30373a0e0d97~tplv-fsvlofm1vi-image.png?lk3s=5d1a069b&x-expires=2069975714&x-signature=jalv4MJ8PCCesyJd7oH87jW6meU%3D"
+    },
+    {
+      "id": "tos-useast5-i-fsvlofm1vi-tx/6d01f96b00664bacbd3b50d5b688b305",
+      "type": "image",
+      "url": "https://p16-oec-university-ttp-sign.tiktokcdn-us.com/tos-useast5-i-fsvlofm1vi-tx/6d01f96b00664bacbd3b50d5b688b305~tplv-fsvlofm1vi-image.png?lk3s=5d1a069b&x-expires=2069975715&x-signature=j%2Bnn8WWhwngvM6uRq9X1RKZuAu8%3D"
+    },
+    {
+      "id": "tos-useast5-i-fsvlofm1vi-tx/7ea35d0b8dfa42e6a51bf14a01e8ef33",
+      "type": "image",
+      "url": "https://p16-oec-university-ttp-sign.tiktokcdn-us.com/tos-useast5-i-fsvlofm1vi-tx/7ea35d0b8dfa42e6a51bf14a01e8ef33~tplv-fsvlofm1vi-image.png?lk3s=5d1a069b&x-expires=2069975712&x-signature=luc9FG9enLlILq%2FqmSYlXXh%2BRcU%3D"
+    },
+    {
+      "id": "tos-useast5-i-fsvlofm1vi-tx/f9a7b08d5a3341f78fafc34ec42b7cd2",
+      "type": "image",
+      "url": "https://p16-oec-university-ttp-sign.tiktokcdn-us.com/tos-useast5-i-fsvlofm1vi-tx/f9a7b08d5a3341f78fafc34ec42b7cd2~tplv-fsvlofm1vi-image.png?lk3s=5d1a069b&x-expires=2069975710&x-signature=tYQvuRR0F91D3rOjxhkMNeQpKXM%3D"
+    },
+    {
+      "id": "tos-useast5-i-fsvlofm1vi-tx/fd0de90ff8f84802ad55bb6803c43659",
+      "type": "image",
+      "url": "https://p16-oec-university-ttp-sign.tiktokcdn-us.com/tos-useast5-i-fsvlofm1vi-tx/fd0de90ff8f84802ad55bb6803c43659~tplv-fsvlofm1vi-image.png?lk3s=5d1a069b&x-expires=2069975712&x-signature=eZIYFtjta6gd3Plydc9Y46ulfhc%3D"
+    },
+    {
+      "id": "tos-useast5-i-fsvlofm1vi-tx/00a0b7a99f2145ff84aff0da70292f4b",
+      "type": "image",
+      "url": "https://p16-oec-university-ttp-sign.tiktokcdn-us.com/tos-useast5-i-fsvlofm1vi-tx/00a0b7a99f2145ff84aff0da70292f4b~tplv-fsvlofm1vi-image.jpeg?lk3s=5d1a069b&x-expires=2069975711&x-signature=at%2F0Nux1XcNXhgXGmVCxtHvlCNE%3D"
+    },
+    {
+      "id": "tos-useast5-i-fsvlofm1vi-tx/c327b833c61945c8ab1437843cfc72e8",
+      "type": "image",
+      "url": "https://p16-oec-university-ttp-sign.tiktokcdn-us.com/tos-useast5-i-fsvlofm1vi-tx/c327b833c61945c8ab1437843cfc72e8~tplv-fsvlofm1vi-image.jpeg?lk3s=5d1a069b&x-expires=2069975712&x-signature=4zF2k%2FJ35KQ0LRn53QuPfU1Ph5U%3D"
+    },
+    {
+      "id": "tos-useast5-i-fsvlofm1vi-tx/18b5d309a738460ea0caf952abfc8f55",
+      "type": "image",
+      "url": "https://p16-oec-university-ttp-sign.tiktokcdn-us.com/tos-useast5-i-fsvlofm1vi-tx/18b5d309a738460ea0caf952abfc8f55~tplv-fsvlofm1vi-image.jpeg?lk3s=5d1a069b&x-expires=2069975710&x-signature=UWWnJuXVu2l3%2BK5YO0vipSuL68k%3D"
+    },
+    {
+      "id": "tos-useast5-i-fsvlofm1vi-tx/7951bc53b65d46f99d16b68c32beedf0",
+      "type": "image",
+      "url": "https://p16-oec-university-ttp-sign.tiktokcdn-us.com/tos-useast5-i-fsvlofm1vi-tx/7951bc53b65d46f99d16b68c32beedf0~tplv-fsvlofm1vi-image.png?lk3s=5d1a069b&x-expires=2069975713&x-signature=eWMxEely3WjVwKFFw1xKmReg4nI%3D"
+    },
+    {
+      "id": "tos-useast5-i-fsvlofm1vi-tx/41bff92413294448bdd987273f01b9f6",
+      "type": "image",
+      "url": "https://p16-oec-university-ttp-sign.tiktokcdn-us.com/tos-useast5-i-fsvlofm1vi-tx/41bff92413294448bdd987273f01b9f6~tplv-fsvlofm1vi-image.jpeg?lk3s=5d1a069b&x-expires=2069975711&x-signature=o2txv1oy17KH5ZX0qpUDx6t9SIg%3D"
+    },
+    {
+      "id": "tos-useast5-i-fsvlofm1vi-tx/d3c96e62f88c41deb573e0dbd3425f46",
+      "type": "image",
+      "url": "https://p16-oec-university-ttp-sign.tiktokcdn-us.com/tos-useast5-i-fsvlofm1vi-tx/d3c96e62f88c41deb573e0dbd3425f46~tplv-fsvlofm1vi-image.png?lk3s=5d1a069b&x-expires=2069975711&x-signature=I6lNO9iP3AL8oc6LP0AuM4lyYRA%3D"
+    },
+    {
+      "id": "tos-useast5-i-fsvlofm1vi-tx/ced85639f45b418d908e334c33f4b3a4",
+      "type": "image",
+      "url": "https://p16-oec-university-ttp-sign.tiktokcdn-us.com/tos-useast5-i-fsvlofm1vi-tx/ced85639f45b418d908e334c33f4b3a4~tplv-fsvlofm1vi-image.png?lk3s=5d1a069b&x-expires=2069975712&x-signature=EVNPcQAtqfRgHOD9XUoSrU%2BWSTA%3D"
+    }
+  ]
+}
