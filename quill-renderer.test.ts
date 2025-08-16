@@ -160,10 +160,10 @@ test('single insert', () => {
 test('bold text domobj to string', () => {
   let domObj = {
     "article": {
-      "children": [
+      children: [
         {
           "p": {
-            "children": [
+            children: [
               {
                 "span": "Each business owner and business representative must have a valid United States Passport/Passport Card, United States Driver License, State ID, "
               },
@@ -239,17 +239,17 @@ test('heading', (t) => {
     } as const satisfies QuillJson;
     const want: DomObj = {
       "article": {
-        "children": [
+        children: [
           {
             "p": {
-              "children": [
-                { "h1": { children: [{ span: "This is a heading 1" }] } },
+              children: [
+                { "h1": { children: [{ "span": "This is a heading 1" }] } },
               ],
             }
           },
           {
             "p": {
-              "children": [
+              children: [
                 { "span": "another line" }
               ]
             }
@@ -270,10 +270,10 @@ const renderQuillToString = (quillJson: DeepReadonly<QuillJson>): string => {
 function renderQuillToDomObj(quillJson: DeepReadonly<QuillJson>): DomObj {
   let domObj: DomObj = {
     article: {
-      "children": [
+      children: [
         {
           "p": {
-            "children": []
+            children: []
           }
         }
       ]
@@ -291,7 +291,7 @@ function renderQuillToDomObj(quillJson: DeepReadonly<QuillJson>): DomObj {
       if (j > 0) { // New paragraph
         domObj.article!.children!.push({
           "p": {
-            "children": []
+            children: []
           }
         })
         ctx.isInHeading = false;
