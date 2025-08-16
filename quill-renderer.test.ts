@@ -114,49 +114,151 @@ const newLine = {
 } as const satisfies QuillJson;
 console.log(encodeDoc(newLine));
 
-const renderQuill = (quillJson: DeepReadonly<QuillJson>): string => {
+type HtmlTag = "article" | "p" | "span" | "strong";
+type DomObj = {
+  [tag in HtmlTag]?: {
+    children?: Array<DomObj>;
+  } | string;
+}
+const renderQuillToString = (quillJson: DeepReadonly<QuillJson>): string => {
+  const domObj = renderQuillToDomObj(quillJson);
+  return domObjToString(domObj);
+}
+
+function renderQuillToDomObj(quillJson: DeepReadonly<QuillJson>): DomObj {
+  let domObj: DomObj = {
+    article: {
+      "children": [
+        {
+          "p": {
+            "children": []
+          }
+        }
+      ]
+    }
+  }
+  assert(domObj.article && typeof domObj.article !== "string" && Array.isArray(domObj.article.children), "Invalid initial domObj structure");
   const ops = quillJson.deltas["0"]!.ops;
-  let lines: string[][] = [[]];
   for (let i = 0; i < ops.length; ++i) {
     let op = ops[i]!;
     const lineParts = op.insert.split('\n');
     for (let j = 0; j < lineParts.length; ++j) {
       if (j > 0) {
-        lines.push([]); // New line
+        domObj.article!.children!.push({
+          "p": {
+            "children": []
+          }
+        })
       }
       if (lineParts[j] === '') {
         continue; // Skip empty parts
       }
       const part = lineParts[j]!;
+      const lastParagraph = domObj.article.children[domObj.article.children.length - 1]!.p!;
+      assert(lastParagraph && typeof lastParagraph !== "string" && Array.isArray(lastParagraph.children), "Invalid paragraph structure");
       if (op.attributes?.bold === "true") {
-        lines[lines.length - 1]!.push(`<strong>${part}</strong>`);
+        lastParagraph.children.push(
+          { "strong": part }
+        )
       } else {
-        lines[lines.length - 1]!.push(`<span>${part}</span>`);
+        lastParagraph.children.push(
+          { "span": part }
+        );
       }
     }
   }
-  console.log({ lines })
-  return lines
-    .map(line => line.join(''))
-    .map(line => `<p>${line}</p>`)
-    .join('');
+  return domObj;
 }
 
-test('quill-renderer', (t) => {
-  t.test('single insert', () => {
-    const want = html`<p><span>This is a simple document.</span></p>`
-    const got = renderQuill(singleInsert)
-    assert.strictEqual(got, want);
-  });
-  t.test('bold text', () => {
-    const want = html`<p><span>Each business owner and business representative must have a valid United States Passport/Passport Card, United States Driver License, State ID, </span><strong>or</strong><span> Permanent Resident Card.</span></p>`;
-    const got = renderQuill(bold);
-    assert.strictEqual(got, want);
-  })
-  t.test('new line', () => {
-    const want = html`<p><span>Line 1</span></p><p><span>Line 2</span><span>end of line 2 </span></p><p><strong>Line 3</strong></p><p><strong>Line 4</strong></p><p></p><p><span>Line 5</span></p>`;
-    const got = renderQuill(newLine);
-    assert.strictEqual(got, want);
-  });
+function domObjToString(domObj: DomObj): string {
+  const convert = (obj: DomObj): string => {
+    let result = '';
+    for (const [tag, content] of Object.entries(obj)) {
+      if (typeof content !== "string" && Array.isArray(content.children)) {
+        const childrenStr = content.children.map(child => convert(child)).join('');
+        result += `<${tag}>${childrenStr}</${tag}>`;
+      } else if (typeof content === 'string') {
+        result += `<${tag}>${content}</${tag}>`;
+      } else {
+        throw new Error(`Unexpected content type for tag ${tag}: ${typeof content}`);
+      }
+    }
+    return result;
+  };
+  return convert(domObj);
+}
 
+test('single insert to domobj', () => {
+  const want = {
+    "article": {
+      children: [
+        {
+          "p": {
+            children: [
+              {
+                "span": "This is a simple document."
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+  const got = renderQuillToDomObj(singleInsert);
+  assert.deepEqual(got, want);
+})
+test('single insert DomObj to string', () => {
+  const want = html`<article><p><span>This is a simple document.</span></p></article>`;
+  const singleInsertDomObj = {
+    "p": {
+      children: [
+        {
+          "span": "This is a simple document."
+        }
+      ]
+    }
+  };
+  const got = domObjToString({ "article": { children: [singleInsertDomObj] } });
+  assert.strictEqual(got, want);
+})
+test('new line', () => {
+  const want = html`<article><p><span>Line 1</span></p><p><span>Line 2</span><span>end of line 2 </span></p><p><strong>Line 3</strong></p><p><strong>Line 4</strong></p><p></p><p><span>Line 5</span></p></article>`;
+  const got = renderQuillToString(newLine);
+  assert.strictEqual(got, want);
+})
+test('single insert', () => {
+  const want = html`<article><p><span>This is a simple document.</span></p></article>`
+  const got = renderQuillToString(singleInsert)
+  assert.strictEqual(got, want);
+});
+test('bold text domobj to string', () => {
+  let domObj = {
+    "article": {
+      "children": [
+        {
+          "p": {
+            "children": [
+              {
+                "span": "Each business owner and business representative must have a valid United States Passport/Passport Card, United States Driver License, State ID, "
+              },
+              {
+                "strong": "or"
+              },
+              {
+                "span": " Permanent Resident Card."
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+  const want = html`<article><p><span>Each business owner and business representative must have a valid United States Passport/Passport Card, United States Driver License, State ID, </span><strong>or</strong><span> Permanent Resident Card.</span></p></article>`;
+  const got = domObjToString(domObj);
+  assert.strictEqual(got, want);
+})
+test('bold text', () => {
+  const want = html`<article><p><span>Each business owner and business representative must have a valid United States Passport/Passport Card, United States Driver License, State ID, </span><strong>or</strong><span> Permanent Resident Card.</span></p></article>`;
+  const got = renderQuillToString(bold);
+  assert.strictEqual(got, want);
 })
