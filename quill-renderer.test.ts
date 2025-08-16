@@ -68,6 +68,7 @@ const bold = {
   }
 } as const satisfies QuillJson;
 
+
 const encodeDoc = (quillJson: DeepReadonly<QuillJson>) => {
   return JSON.stringify({
     "code": 0,
@@ -86,12 +87,16 @@ console.log(encodeDoc(bold));
 
 const renderQuill = (quillJson: DeepReadonly<QuillJson>): string => {
   const ops = quillJson.deltas["0"]!.ops;
-  return ops.map(op => {
+  let lines: string[] = [];
+  for (let i = 0; i < ops.length; ++i) {
+    let op = ops[i]!;
     if (op.attributes?.bold === "true") {
-      return html`<strong>${op.insert}</strong>`;
+      lines.push(html`<strong>${op.insert}</strong>`);
+    } else {
+      lines.push(html`<span>${op.insert}</span>`)
     }
-    return html`<span>${op.insert}</span>`;
-  }).join('');
+  }
+  return lines.join('');
 }
 
 test('quill-renderer', (t) => {
