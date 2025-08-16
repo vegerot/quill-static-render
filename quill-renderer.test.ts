@@ -21,6 +21,9 @@ export type QuillJson = {
         insert: string;
         attributes?: {
           bold?: "true" | "false";
+          heading?: "h1" | "h2" | "h3" | "h4" | "h5" | "h6";
+          id?: string;
+          lmkr?: string; // Link marker
         }
       }>;
       zoneId: "0";
@@ -46,7 +49,7 @@ const encodeDoc = (quillJson: DeepReadonly<QuillJson>) => {
   }, null, 2);
 }
 
-type HtmlTag = "article" | "p" | "span" | "strong";
+type HtmlTag = "article" | "p" | "span" | "strong" | "h1" | "h2" | "h3" | "h4" | "h5" | "h6";
 type DomObj = {
   [tag in HtmlTag]?: {
     children?: Array<DomObj>;
@@ -210,6 +213,55 @@ test('bold text', () => {
   assert.strictEqual(got, want);
 })
 
+test('heading', (t) => {
+  t.test("h1", () => {
+    const h1QuillJson = {
+      "version": 2,
+      "deltas": {
+        "0": {
+          "zoneId": "0",
+          "zoneType": "Z",
+          "ops": [
+            {
+              "attributes": {
+                "heading": "h1",
+                "id": "heading-1",
+                "lmkr": "1",
+              },
+              "insert": "*",
+            },
+            {
+              "insert": "This is a heading 1\nanother line"
+            }
+          ]
+        }
+      }
+    } as const satisfies QuillJson;
+    const want: DomObj = {
+      "article": {
+        "children": [
+          {
+            "p": {
+              "children": [
+                { "h1": { children: [{ span: "This is a heading 1" }] } },
+              ],
+            }
+          },
+          {
+            "p": {
+              "children": [
+                { "span": "another line" }
+              ]
+            }
+          }
+        ]
+      }
+    }
+    const got = renderQuillToDomObj(h1QuillJson);
+    assert.deepEqual(got, want);
+  })
+})
+
 const renderQuillToString = (quillJson: DeepReadonly<QuillJson>): string => {
   const domObj = renderQuillToDomObj(quillJson);
   return domObjToString(domObj);
@@ -228,17 +280,21 @@ function renderQuillToDomObj(quillJson: DeepReadonly<QuillJson>): DomObj {
     }
   }
   assert(domObj.article && typeof domObj.article !== "string" && Array.isArray(domObj.article.children), "Invalid initial domObj structure");
+  const ctx = {
+    isInHeading: false,
+  }
   const ops = quillJson.deltas["0"]!.ops;
   for (let i = 0; i < ops.length; ++i) {
     let op = ops[i]!;
     const lineParts = op.insert.split('\n');
     for (let j = 0; j < lineParts.length; ++j) {
-      if (j > 0) {
+      if (j > 0) { // New paragraph
         domObj.article!.children!.push({
           "p": {
             "children": []
           }
         })
+        ctx.isInHeading = false;
       }
       if (lineParts[j] === '') {
         continue; // Skip empty parts
@@ -246,12 +302,22 @@ function renderQuillToDomObj(quillJson: DeepReadonly<QuillJson>): DomObj {
       const part = lineParts[j]!;
       const lastParagraph = domObj.article.children[domObj.article.children.length - 1]!.p!;
       assert(lastParagraph && typeof lastParagraph !== "string" && Array.isArray(lastParagraph.children), "Invalid paragraph structure");
-      if (op.attributes?.bold === "true") {
-        lastParagraph.children.push(
+      const insertAt = !ctx.isInHeading ? lastParagraph : lastParagraph.children[lastParagraph.children.length - 1]!.h1!;
+      assert(insertAt && typeof insertAt !== "string", "Invalid insertAt structure");
+      if (op.attributes?.heading) {
+        assert(part === op.insert && op.insert === "*", "Heading insert must be asterisk");
+        assert(!ctx.isInHeading, "Cannot have nested headings");
+        ctx.isInHeading = true;
+        const headingTag = op.attributes.heading;
+        insertAt.children!.push({
+          [headingTag]: { children: [] }
+        })
+      } else if (op.attributes?.bold === "true") {
+        insertAt.children!.push(
           { "strong": part }
         )
       } else {
-        lastParagraph.children.push(
+        insertAt.children!.push(
           { "span": part }
         );
       }
