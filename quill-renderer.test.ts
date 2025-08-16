@@ -29,44 +29,6 @@ export type QuillJson = {
   }
 }
 
-const singleInsert = {
-  "version": 2,
-  "deltas": {
-    "0": {
-      "ops": [
-        {
-          "insert": "This is a simple document."
-        }
-      ],
-      "zoneId": "0",
-      "zoneType": "Z"
-    }
-  }
-} as const;
-
-const bold = {
-  "version": 2,
-  "deltas": {
-    "0": {
-      "zoneId": "0",
-      "zoneType": "Z",
-      "ops": [
-        {
-          "insert": "Each business owner and business representative must have a valid United States Passport/Passport Card, United States Driver License, State ID, "
-        },
-        {
-          "attributes": {
-            "bold": "true"
-          },
-          "insert": "or"
-        },
-        {
-          "insert": " Permanent Resident Card."
-        },
-      ]
-    }
-  }
-} as const satisfies QuillJson;
 
 
 const encodeDoc = (quillJson: DeepReadonly<QuillJson>) => {
@@ -83,36 +45,6 @@ const encodeDoc = (quillJson: DeepReadonly<QuillJson>) => {
 
   }, null, 2);
 }
-const newLine = {
-  "version": 2,
-  "deltas": {
-    "0": {
-      "zoneId": "0",
-      "zoneType": "Z",
-      "ops": [
-        {
-          "insert": "Line 1\n"
-        },
-        {
-          "insert": "Line 2"
-        },
-        {
-          "insert": "end of line 2 \n"
-        },
-        {
-          "insert": "Line 3\nLine 4",
-          "attributes": {
-            "bold": "true"
-          }
-        },
-        {
-          "insert": "\n\nLine 5"
-        }
-      ]
-    }
-  }
-} as const satisfies QuillJson;
-console.log(encodeDoc(newLine));
 
 type HtmlTag = "article" | "p" | "span" | "strong";
 type DomObj = {
@@ -120,6 +52,164 @@ type DomObj = {
     children?: Array<DomObj>;
   } | string;
 }
+
+test('single insert to domobj', () => {
+  const singleInsert = {
+    "version": 2,
+    "deltas": {
+      "0": {
+        "ops": [
+          {
+            "insert": "This is a simple document."
+          }
+        ],
+        "zoneId": "0",
+        "zoneType": "Z"
+      }
+    }
+  } as const;
+  const want = {
+    "article": {
+      children: [
+        {
+          "p": {
+            children: [
+              {
+                "span": "This is a simple document."
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+  const got = renderQuillToDomObj(singleInsert);
+  assert.deepEqual(got, want);
+})
+test('single insert DomObj to string', () => {
+  const want = html`<article><p><span>This is a simple document.</span></p></article>`;
+  const singleInsertDomObj = {
+    "p": {
+      children: [
+        {
+          "span": "This is a simple document."
+        }
+      ]
+    }
+  };
+  const got = domObjToString({ "article": { children: [singleInsertDomObj] } });
+  assert.strictEqual(got, want);
+})
+test('new line', () => {
+  const newLine = {
+    "version": 2,
+    "deltas": {
+      "0": {
+        "zoneId": "0",
+        "zoneType": "Z",
+        "ops": [
+          {
+            "insert": "Line 1\n"
+          },
+          {
+            "insert": "Line 2"
+          },
+          {
+            "insert": "end of line 2 \n"
+          },
+          {
+            "insert": "Line 3\nLine 4",
+            "attributes": {
+              "bold": "true"
+            }
+          },
+          {
+            "insert": "\n\nLine 5"
+          }
+        ]
+      }
+    }
+  } as const satisfies QuillJson;
+
+  const want = html`<article><p><span>Line 1</span></p><p><span>Line 2</span><span>end of line 2 </span></p><p><strong>Line 3</strong></p><p><strong>Line 4</strong></p><p></p><p><span>Line 5</span></p></article>`;
+  const got = renderQuillToString(newLine);
+  assert.strictEqual(got, want);
+})
+test('single insert', () => {
+  const singleInsert = {
+    "version": 2,
+    "deltas": {
+      "0": {
+        "ops": [
+          {
+            "insert": "This is a simple document."
+          }
+        ],
+        "zoneId": "0",
+        "zoneType": "Z"
+      }
+    }
+  } as const;
+  const want = html`<article><p><span>This is a simple document.</span></p></article>`
+  const got = renderQuillToString(singleInsert)
+  assert.strictEqual(got, want);
+});
+test('bold text domobj to string', () => {
+  let domObj = {
+    "article": {
+      "children": [
+        {
+          "p": {
+            "children": [
+              {
+                "span": "Each business owner and business representative must have a valid United States Passport/Passport Card, United States Driver License, State ID, "
+              },
+              {
+                "strong": "or"
+              },
+              {
+                "span": " Permanent Resident Card."
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+  const want = html`<article><p><span>Each business owner and business representative must have a valid United States Passport/Passport Card, United States Driver License, State ID, </span><strong>or</strong><span> Permanent Resident Card.</span></p></article>`;
+  const got = domObjToString(domObj);
+  assert.strictEqual(got, want);
+})
+
+test('bold text', () => {
+  let boldQuillJson = {
+    "version": 2,
+    "deltas": {
+      "0": {
+        "zoneId": "0",
+        "zoneType": "Z",
+        "ops": [
+          {
+            "insert": "Each business owner and business representative must have a valid United States Passport/Passport Card, United States Driver License, State ID, "
+          },
+          {
+            "attributes": {
+              "bold": "true"
+            },
+            "insert": "or"
+          },
+          {
+            "insert": " Permanent Resident Card."
+          },
+        ]
+      }
+    }
+  } as const satisfies QuillJson;
+  const want = html`<article><p><span>Each business owner and business representative must have a valid United States Passport/Passport Card, United States Driver License, State ID, </span><strong>or</strong><span> Permanent Resident Card.</span></p></article>`;
+  const got = renderQuillToString(boldQuillJson);
+  assert.strictEqual(got, want);
+})
+
 const renderQuillToString = (quillJson: DeepReadonly<QuillJson>): string => {
   const domObj = renderQuillToDomObj(quillJson);
   return domObjToString(domObj);
@@ -187,78 +277,3 @@ function domObjToString(domObj: DomObj): string {
   };
   return convert(domObj);
 }
-
-test('single insert to domobj', () => {
-  const want = {
-    "article": {
-      children: [
-        {
-          "p": {
-            children: [
-              {
-                "span": "This is a simple document."
-              }
-            ]
-          }
-        }
-      ]
-    }
-  }
-  const got = renderQuillToDomObj(singleInsert);
-  assert.deepEqual(got, want);
-})
-test('single insert DomObj to string', () => {
-  const want = html`<article><p><span>This is a simple document.</span></p></article>`;
-  const singleInsertDomObj = {
-    "p": {
-      children: [
-        {
-          "span": "This is a simple document."
-        }
-      ]
-    }
-  };
-  const got = domObjToString({ "article": { children: [singleInsertDomObj] } });
-  assert.strictEqual(got, want);
-})
-test('new line', () => {
-  const want = html`<article><p><span>Line 1</span></p><p><span>Line 2</span><span>end of line 2 </span></p><p><strong>Line 3</strong></p><p><strong>Line 4</strong></p><p></p><p><span>Line 5</span></p></article>`;
-  const got = renderQuillToString(newLine);
-  assert.strictEqual(got, want);
-})
-test('single insert', () => {
-  const want = html`<article><p><span>This is a simple document.</span></p></article>`
-  const got = renderQuillToString(singleInsert)
-  assert.strictEqual(got, want);
-});
-test('bold text domobj to string', () => {
-  let domObj = {
-    "article": {
-      "children": [
-        {
-          "p": {
-            "children": [
-              {
-                "span": "Each business owner and business representative must have a valid United States Passport/Passport Card, United States Driver License, State ID, "
-              },
-              {
-                "strong": "or"
-              },
-              {
-                "span": " Permanent Resident Card."
-              }
-            ]
-          }
-        }
-      ]
-    }
-  }
-  const want = html`<article><p><span>Each business owner and business representative must have a valid United States Passport/Passport Card, United States Driver License, State ID, </span><strong>or</strong><span> Permanent Resident Card.</span></p></article>`;
-  const got = domObjToString(domObj);
-  assert.strictEqual(got, want);
-})
-test('bold text', () => {
-  const want = html`<article><p><span>Each business owner and business representative must have a valid United States Passport/Passport Card, United States Driver License, State ID, </span><strong>or</strong><span> Permanent Resident Card.</span></p></article>`;
-  const got = renderQuillToString(bold);
-  assert.strictEqual(got, want);
-})
