@@ -31,14 +31,10 @@ export type QuillJson = {
 }
 
 type HtmlTag = "article" | "p" | "span" | "strong" | "h1" | "h2" | "h3" | "h4" | "h5" | "h6";
-export type DomObj = {
-  [tag in HtmlTag]?: {
-    children?: Array<DomObj>;
-  } | string;
-}
-
-
-
+export type DomObj = Array<{
+  tag: HtmlTag;
+  children?: DomObj | string;
+}>
 
 export const renderQuillToString = (quillJson: DeepReadonly<QuillJson>): string => {
   const domObj = renderQuillToDomObj(quillJson);
@@ -46,18 +42,17 @@ export const renderQuillToString = (quillJson: DeepReadonly<QuillJson>): string 
 }
 
 export function renderQuillToDomObj(quillJson: DeepReadonly<QuillJson>): DomObj {
-  let domObj: DomObj = {
-    article: {
+  let domObj: DomObj = [
+    {
+      tag: "article",
       children: [
         {
-          "p": {
-            children: []
-          }
+          tag: "p",
+          children: []
         }
       ]
     }
-  }
-  assert(domObj.article && typeof domObj.article !== "string" && Array.isArray(domObj.article.children), "Invalid initial domObj structure");
+  ];
   const ctx = {
     isInHeading: false,
   }
@@ -66,37 +61,44 @@ export function renderQuillToDomObj(quillJson: DeepReadonly<QuillJson>): DomObj 
     let op = ops[i]!;
     const lineParts = op.insert.split('\n');
     for (let j = 0; j < lineParts.length; ++j) {
+        assert(domObj && domObj.length > 0 && domObj[0] && Array.isArray(domObj[0].children));
       if (j > 0) { // New paragraph
-        domObj.article!.children!.push({
-          "p": {
-            children: []
-          }
-        })
+        (domObj[0].children).push({
+          tag: "p",
+          children: []
+        });
         ctx.isInHeading = false;
       }
       if (lineParts[j] === '') {
         continue; // Skip empty parts
       }
       const part = lineParts[j]!;
-      const lastParagraph = domObj.article.children[domObj.article.children.length - 1]!.p!;
-      assert(lastParagraph && typeof lastParagraph !== "string" && Array.isArray(lastParagraph.children), "Invalid paragraph structure");
-      const insertAt = !ctx.isInHeading ? lastParagraph : lastParagraph.children[lastParagraph.children.length - 1]!.h1!;
-      assert(insertAt && typeof insertAt !== "string", "Invalid insertAt structure");
+      const articleChildren = domObj[0].children;
+      const lastParagraph = articleChildren[articleChildren.length - 1];
+      assert(lastParagraph && lastParagraph.tag === "p" && Array.isArray(lastParagraph.children), "Invalid paragraph structure");
+      let insertAt: any = lastParagraph;
+      if (ctx.isInHeading && Array.isArray(lastParagraph.children) && lastParagraph.children.length > 0) {
+        const lastHeading = lastParagraph.children[lastParagraph.children.length - 1]!;
+        if (lastHeading.tag && lastHeading.tag.startsWith("h")) {
+          insertAt = lastHeading;
+        }
+      }
       if (op.attributes?.heading) {
         assert(part === op.insert && op.insert === "*", "Heading insert must be asterisk");
         assert(!ctx.isInHeading, "Cannot have nested headings");
         ctx.isInHeading = true;
         const headingTag = op.attributes.heading;
-        insertAt.children!.push({
-          [headingTag]: { children: [] }
-        })
+        (insertAt.children as DomObj).push({
+          tag: headingTag,
+          children: []
+        });
       } else if (op.attributes?.bold === "true") {
-        insertAt.children!.push(
-          { "strong": part }
-        )
+        (insertAt.children as DomObj).push(
+          { tag: "strong", children: part }
+        );
       } else {
-        insertAt.children!.push(
-          { "span": part }
+        (insertAt.children as DomObj).push(
+          { tag: "span", children: part }
         );
       }
     }
@@ -105,16 +107,19 @@ export function renderQuillToDomObj(quillJson: DeepReadonly<QuillJson>): DomObj 
 }
 
 export function domObjToString(domObj: DomObj): string {
-  const convert = (obj: DomObj): string => {
+  const convert = (objs: DomObj): string => {
     let result = '';
-    for (const [tag, content] of Object.entries(obj)) {
-      if (typeof content !== "string" && Array.isArray(content.children)) {
-        const childrenStr = content.children.map(child => convert(child)).join('');
+    for (const obj of objs) {
+      const { tag, children } = obj;
+      if (Array.isArray(children)) {
+        const childrenStr = convert(children);
         result += html`<${tag}>${childrenStr}</${tag}>`;
-      } else if (typeof content === 'string') {
-        result += html`<${tag}>${content}</${tag}>`;
+      } else if (typeof children === 'string') {
+        result += html`<${tag}>${children}</${tag}>`;
+      } else if (children === undefined) {
+        result += html`<${tag}></${tag}>`;
       } else {
-        throw new Error(`Unexpected content type for tag ${tag}: ${typeof content}`);
+        throw new Error(`Unexpected content type for tag ${tag}: ${typeof children}`);
       }
     }
     return result;

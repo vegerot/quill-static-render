@@ -39,36 +39,42 @@ test('single insert to domobj', () => {
       }
     }
   } as const;
-  const want = {
-    "article": {
-      children: [
-        {
-          "p": {
-            children: [
-              {
-                "span": "This is a simple document."
-              }
-            ]
+  const want = [{
+    tag: "article",
+    children: [
+      {
+        tag: "p",
+        children: [
+          {
+            tag: "span",
+            children: "This is a simple document."
           }
-        }
-      ]
-    }
-  }
+        ]
+      }
+    ]
+  }] as const satisfies DomObj;
   const got = renderQuillToDomObj(singleInsert);
   assert.deepEqual(got, want);
 })
 test('single insert DomObj to string', () => {
   const want = html`<article><p><span>This is a simple document.</span></p></article>`;
-  const singleInsertDomObj = {
-    "p": {
+  const singleInsertDomObj: DomObj = [
+    {
+      tag: "p",
       children: [
         {
-          "span": "This is a simple document."
+          tag: "span",
+          children: "This is a simple document."
         }
       ]
     }
-  };
-  const got = domObjToString({ "article": { children: [singleInsertDomObj] } });
+  ];
+  const got = domObjToString([
+    {
+      tag: "article",
+      children: singleInsertDomObj
+    }
+  ]);
   assert.strictEqual(got, want);
 })
 
@@ -92,27 +98,30 @@ test('single insert', () => {
   assert.strictEqual(got, want);
 });
 test('bold text domobj to string', () => {
-  let domObj = {
-    "article": {
+  let domObj: DomObj = [
+    {
+      tag: "article",
       children: [
         {
-          "p": {
-            children: [
-              {
-                "span": "Each business owner and business representative must have a valid United States Passport/Passport Card, United States Driver License, State ID, "
-              },
-              {
-                "strong": "or"
-              },
-              {
-                "span": " Permanent Resident Card."
-              }
-            ]
-          }
+          tag: "p",
+          children: [
+            {
+              tag: "span",
+              children: "Each business owner and business representative must have a valid United States Passport/Passport Card, United States Driver License, State ID, "
+            },
+            {
+              tag: "strong",
+              children: "or",
+            },
+            {
+              tag: "span",
+              children: " Permanent Resident Card."
+            }
+          ]
         }
       ]
     }
-  }
+  ];
   const want = html`<article><p><span>Each business owner and business representative must have a valid United States Passport/Passport Card, United States Driver License, State ID, </span><strong>or</strong><span> Permanent Resident Card.</span></p></article>`;
   const got = domObjToString(domObj);
   assert.strictEqual(got, want);
@@ -207,28 +216,37 @@ test('heading', (t) => {
         }
       }
     } as const satisfies QuillJson;
-    const want: DomObj = {
-      "article": {
+    const want: DomObj = [
+      {
+        tag: "article",
         children: [
           {
-            "p": {
-              children: [
-                { "h1": { children: [{ "span": "This is a heading 1" }] } },
-              ],
-            }
+            tag: "p",
+            children: [
+              {
+                tag: "h1",
+                children: [
+                  {
+                    tag: "span",
+                    children: "This is a heading 1"
+                  }
+                ]
+              }
+            ]
           },
           {
-            "p": {
-              children: [
-                { "span": "another line" }
-              ]
-            }
+            tag: "p",
+            children: [
+              {
+                tag: "span",
+                children: "another line"
+              }
+            ]
           }
         ]
       }
-    }
+    ];
     const got = renderQuillToDomObj(h1QuillJson);
     assert.deepEqual(got, want);
   })
 })
-
