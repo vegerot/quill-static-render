@@ -111,6 +111,7 @@ test('bold text domobj to string', () => {
             },
             {
               tag: "strong",
+              id: "strong-1",
               children: "or",
             },
             {
@@ -122,7 +123,7 @@ test('bold text domobj to string', () => {
       ]
     }
   ];
-  const want = html`<article><p><span>Each business owner and business representative must have a valid United States Passport/Passport Card, United States Driver License, State ID, </span><strong>or</strong><span> Permanent Resident Card.</span></p></article>`;
+  const want = html`<article><p><span>Each business owner and business representative must have a valid United States Passport/Passport Card, United States Driver License, State ID, </span><strong id="strong-1">or</strong><span> Permanent Resident Card.</span></p></article>`;
   const got = domObjToString(domObj);
   assert.strictEqual(got, want);
 })
@@ -140,7 +141,8 @@ test('bold text', () => {
           },
           {
             "attributes": {
-              "bold": "true"
+              "bold": "true",
+              "id": "strong-1",
             },
             "insert": "or"
           },
@@ -151,7 +153,7 @@ test('bold text', () => {
       }
     }
   } as const satisfies QuillJson;
-  const want = html`<article><p><span>Each business owner and business representative must have a valid United States Passport/Passport Card, United States Driver License, State ID, </span><strong>or</strong><span> Permanent Resident Card.</span></p></article>`;
+  const want = html`<article><p><span>Each business owner and business representative must have a valid United States Passport/Passport Card, United States Driver License, State ID, </span><strong id="strong-1">or</strong><span> Permanent Resident Card.</span></p></article>`;
   const got = renderQuillToString(boldQuillJson);
   assert.strictEqual(got, want);
 })
@@ -225,10 +227,11 @@ test('heading', (t) => {
             children: [
               {
                 tag: "h1",
+                id: "heading-1",
                 children: [
                   {
                     tag: "span",
-                    children: "This is a heading 1"
+                    children: "This is a heading 1",
                   }
                 ]
               }

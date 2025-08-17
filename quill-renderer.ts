@@ -33,6 +33,7 @@ export type QuillJson = {
 type HtmlTag = "article" | "p" | "span" | "strong" | "h1" | "h2" | "h3" | "h4" | "h5" | "h6";
 export type DomObj = Array<{
   tag: HtmlTag;
+  id?: string;
   children?: DomObj | string;
 }>
 
@@ -83,24 +84,27 @@ export function renderQuillToDomObj(quillJson: DeepReadonly<QuillJson>): DomObj 
           insertAt = lastHeading;
         }
       }
+      let nextElement: DomObj[number] = { tag: "span" };
       if (op.attributes?.heading) {
         assert(part === op.insert && op.insert === "*", "Heading insert must be asterisk");
         assert(!ctx.isInHeading, "Cannot have nested headings");
         ctx.isInHeading = true;
         const headingTag = op.attributes.heading;
-        (insertAt.children as DomObj).push({
-          tag: headingTag,
-          children: []
-        });
+        nextElement.tag = headingTag;
+        nextElement.children = [];
+        if (op.attributes.id) {
+          nextElement.id = op.attributes.id;
+        }
       } else if (op.attributes?.bold === "true") {
-        (insertAt.children as DomObj).push(
-          { tag: "strong", children: part }
-        );
+        nextElement.tag = "strong";
+        nextElement.children = part;
+        if (op.attributes.id) {
+          nextElement.id = op.attributes.id;
+        }
       } else {
-        (insertAt.children as DomObj).push(
-          { tag: "span", children: part }
-        );
+        nextElement.children = part;
       }
+      insertAt.children.push(nextElement)
     }
   }
   return domObj;
@@ -113,11 +117,11 @@ export function domObjToString(domObj: DomObj): string {
       const { tag, children } = obj;
       if (Array.isArray(children)) {
         const childrenStr = convert(children);
-        result += html`<${tag}>${childrenStr}</${tag}>`;
+        const attrs = obj.id ? ` id="${obj.id}"` : '';
+        result += html`<${tag}${attrs}>${childrenStr}</${tag}>`;
       } else if (typeof children === 'string') {
-        result += html`<${tag}>${children}</${tag}>`;
-      } else if (children === undefined) {
-        result += html`<${tag}></${tag}>`;
+        const attrs = obj.id ? ` id="${obj.id}"` : '';
+        result += html`<${tag}${attrs}>${children}</${tag}>`;
       } else {
         throw new Error(`Unexpected content type for tag ${tag}: ${typeof children}`);
       }
